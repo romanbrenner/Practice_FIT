@@ -1,0 +1,7 @@
+source_file,subject,predicate,object
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_counterparty,ООО «Бизнес Ресурс»
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_initiator,Кузнецова Е.В.
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_department,отдел закупок
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_amount,"170686,77 RUB"
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_date,06.09.2025
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,based_on_contract,F-801

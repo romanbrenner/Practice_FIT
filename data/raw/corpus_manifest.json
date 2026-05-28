@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "invoice": 60,
+    "payment_order": 50,
+    "bank_statement": 30,
+    "payment_request": 30,
+    "financial_regulation": 20,
+    "free_form_financial_note": 20
+  },
+  "total_documents": 210,
+  "note": "Синтетический корпус финансовых документов для учебной практики."
+}

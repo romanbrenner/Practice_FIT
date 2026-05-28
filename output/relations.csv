@@ -1,0 +1,1627 @@
+source_file,subject,predicate,object
+bank_statement_001.txt,bank_statement:30925114262582739021,belongs_to,ООО «Ритм»
+bank_statement_001.txt,bank_statement:30925114262582739021,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_001.txt,bank_statement:30925114262582739021,contains_operation_with,ООО «ТехИнвест»
+bank_statement_001.txt,bank_statement:30925114262582739021,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_002.txt,bank_statement:76329092791456083318,belongs_to,ООО «Ритм»
+bank_statement_002.txt,bank_statement:76329092791456083318,contains_operation_with,ООО «ФинСервис»
+bank_statement_002.txt,bank_statement:76329092791456083318,contains_operation_with,ООО «ФинСервис»
+bank_statement_002.txt,bank_statement:76329092791456083318,contains_operation_with,ООО «Контур Партнер»
+bank_statement_002.txt,bank_statement:76329092791456083318,contains_operation_with,ООО «ТехИнвест»
+bank_statement_003.txt,bank_statement:59701082207811379956,belongs_to,ООО «Бета Трейд»
+bank_statement_003.txt,bank_statement:59701082207811379956,contains_operation_with,ООО «Орион»
+bank_statement_003.txt,bank_statement:59701082207811379956,contains_operation_with,АО «Северный капитал»
+bank_statement_003.txt,bank_statement:59701082207811379956,contains_operation_with,АО «Норд Финанс»
+bank_statement_003.txt,bank_statement:59701082207811379956,contains_operation_with,ООО «Бета Трейд»
+bank_statement_004.txt,bank_statement:65273543520904217762,belongs_to,ООО «Дельта Сервис»
+bank_statement_004.txt,bank_statement:65273543520904217762,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_004.txt,bank_statement:65273543520904217762,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_004.txt,bank_statement:65273543520904217762,contains_operation_with,ООО «ПромРасчет»
+bank_statement_004.txt,bank_statement:65273543520904217762,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_005.txt,bank_statement:56939290600780686717,belongs_to,АО «Норд Финанс»
+bank_statement_005.txt,bank_statement:56939290600780686717,contains_operation_with,ООО «Ритм»
+bank_statement_005.txt,bank_statement:56939290600780686717,contains_operation_with,ООО «Прайм Системс»
+bank_statement_005.txt,bank_statement:56939290600780686717,contains_operation_with,ООО «Сириус»
+bank_statement_005.txt,bank_statement:56939290600780686717,contains_operation_with,АО «Норд Финанс»
+bank_statement_005.txt,bank_statement:56939290600780686717,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_006.txt,bank_statement:79907726257016580464,belongs_to,ООО «Прайм Системс»
+bank_statement_006.txt,bank_statement:79907726257016580464,contains_operation_with,ООО «Прайм Системс»
+bank_statement_006.txt,bank_statement:79907726257016580464,contains_operation_with,АО «Городские системы»
+bank_statement_006.txt,bank_statement:79907726257016580464,contains_operation_with,ООО «ФинСервис»
+bank_statement_007.txt,bank_statement:18325381793355486401,belongs_to,ООО «Ритм»
+bank_statement_007.txt,bank_statement:18325381793355486401,contains_operation_with,ООО «ПромРасчет»
+bank_statement_007.txt,bank_statement:18325381793355486401,contains_operation_with,ООО «Сириус»
+bank_statement_007.txt,bank_statement:18325381793355486401,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_007.txt,bank_statement:18325381793355486401,contains_operation_with,АО «Северный капитал»
+bank_statement_008.txt,bank_statement:23804682756704310385,belongs_to,АО «Норд Финанс»
+bank_statement_008.txt,bank_statement:23804682756704310385,contains_operation_with,АО «Норд Финанс»
+bank_statement_008.txt,bank_statement:23804682756704310385,contains_operation_with,ООО «Прайм Системс»
+bank_statement_008.txt,bank_statement:23804682756704310385,contains_operation_with,ООО «Ритм»
+bank_statement_008.txt,bank_statement:23804682756704310385,contains_operation_with,ООО «Орион»
+bank_statement_008.txt,bank_statement:23804682756704310385,contains_operation_with,ООО «Контур Партнер»
+bank_statement_008.txt,bank_statement:23804682756704310385,contains_operation_with,ООО «Бизнес Ресурс»
+bank_statement_009.txt,bank_statement:42222310592745238055,belongs_to,ООО «Сириус»
+bank_statement_009.txt,bank_statement:42222310592745238055,contains_operation_with,ООО «Альфа»
+bank_statement_009.txt,bank_statement:42222310592745238055,contains_operation_with,ООО «Контур Партнер»
+bank_statement_009.txt,bank_statement:42222310592745238055,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_009.txt,bank_statement:42222310592745238055,contains_operation_with,АО «Северный капитал»
+bank_statement_009.txt,bank_statement:42222310592745238055,contains_operation_with,ООО «Бизнес Ресурс»
+bank_statement_010.txt,bank_statement:02814069375150939834,belongs_to,АО «Гамма Групп»
+bank_statement_010.txt,bank_statement:02814069375150939834,contains_operation_with,ООО «Прайм Системс»
+bank_statement_010.txt,bank_statement:02814069375150939834,contains_operation_with,ООО «ФинСервис»
+bank_statement_010.txt,bank_statement:02814069375150939834,contains_operation_with,ООО «Орион»
+bank_statement_010.txt,bank_statement:02814069375150939834,contains_operation_with,ООО «Прайм Системс»
+bank_statement_010.txt,bank_statement:02814069375150939834,contains_operation_with,АО «Норд Финанс»
+bank_statement_010.txt,bank_statement:02814069375150939834,contains_operation_with,ООО «Орион»
+bank_statement_011.txt,bank_statement:62656504554781376742,belongs_to,ООО «Дельта Сервис»
+bank_statement_011.txt,bank_statement:62656504554781376742,contains_operation_with,ООО «Прайм Системс»
+bank_statement_011.txt,bank_statement:62656504554781376742,contains_operation_with,АО «Гамма Групп»
+bank_statement_011.txt,bank_statement:62656504554781376742,contains_operation_with,ООО «Ритм»
+bank_statement_012.txt,bank_statement:28792326487049478730,belongs_to,ООО «Сириус»
+bank_statement_012.txt,bank_statement:28792326487049478730,contains_operation_with,АО «Каскад»
+bank_statement_012.txt,bank_statement:28792326487049478730,contains_operation_with,ООО «Контур Партнер»
+bank_statement_012.txt,bank_statement:28792326487049478730,contains_operation_with,АО «Каскад»
+bank_statement_012.txt,bank_statement:28792326487049478730,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_013.txt,bank_statement:15890429025725204565,belongs_to,ООО «Альфа»
+bank_statement_013.txt,bank_statement:15890429025725204565,contains_operation_with,ООО «Контур Партнер»
+bank_statement_013.txt,bank_statement:15890429025725204565,contains_operation_with,ООО «Контур Партнер»
+bank_statement_013.txt,bank_statement:15890429025725204565,contains_operation_with,ООО «ФинСервис»
+bank_statement_013.txt,bank_statement:15890429025725204565,contains_operation_with,ООО «ПромРасчет»
+bank_statement_013.txt,bank_statement:15890429025725204565,contains_operation_with,АО «Норд Финанс»
+bank_statement_014.txt,bank_statement:28457652132833898881,belongs_to,ООО «Альфа»
+bank_statement_014.txt,bank_statement:28457652132833898881,contains_operation_with,ООО «Сириус»
+bank_statement_014.txt,bank_statement:28457652132833898881,contains_operation_with,ООО «ТехИнвест»
+bank_statement_014.txt,bank_statement:28457652132833898881,contains_operation_with,ООО «Ритм»
+bank_statement_014.txt,bank_statement:28457652132833898881,contains_operation_with,ООО «Контур Партнер»
+bank_statement_014.txt,bank_statement:28457652132833898881,contains_operation_with,ООО «Прайм Системс»
+bank_statement_015.txt,bank_statement:40132234232161107603,belongs_to,ООО «Сириус»
+bank_statement_015.txt,bank_statement:40132234232161107603,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_015.txt,bank_statement:40132234232161107603,contains_operation_with,ООО «Бета Трейд»
+bank_statement_015.txt,bank_statement:40132234232161107603,contains_operation_with,ООО «Орион»
+bank_statement_016.txt,bank_statement:32501249552893891190,belongs_to,ООО «Бета Трейд»
+bank_statement_016.txt,bank_statement:32501249552893891190,contains_operation_with,АО «Норд Финанс»
+bank_statement_016.txt,bank_statement:32501249552893891190,contains_operation_with,ООО «ПромРасчет»
+bank_statement_016.txt,bank_statement:32501249552893891190,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_017.txt,bank_statement:83615171827548015716,belongs_to,АО «Каскад»
+bank_statement_017.txt,bank_statement:83615171827548015716,contains_operation_with,ООО «Контур Партнер»
+bank_statement_017.txt,bank_statement:83615171827548015716,contains_operation_with,ООО «ТехИнвест»
+bank_statement_017.txt,bank_statement:83615171827548015716,contains_operation_with,АО «Каскад»
+bank_statement_017.txt,bank_statement:83615171827548015716,contains_operation_with,ООО «Бета Трейд»
+bank_statement_018.txt,bank_statement:15353961367499465796,belongs_to,ООО «Орион»
+bank_statement_018.txt,bank_statement:15353961367499465796,contains_operation_with,ООО «Орион»
+bank_statement_018.txt,bank_statement:15353961367499465796,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_018.txt,bank_statement:15353961367499465796,contains_operation_with,ООО «Бета Трейд»
+bank_statement_018.txt,bank_statement:15353961367499465796,contains_operation_with,АО «Гамма Групп»
+bank_statement_018.txt,bank_statement:15353961367499465796,contains_operation_with,АО «Городские системы»
+bank_statement_019.txt,bank_statement:99118773477848588006,belongs_to,ООО «Прайм Системс»
+bank_statement_019.txt,bank_statement:99118773477848588006,contains_operation_with,АО «Городские системы»
+bank_statement_019.txt,bank_statement:99118773477848588006,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_019.txt,bank_statement:99118773477848588006,contains_operation_with,ООО «ФинСервис»
+bank_statement_019.txt,bank_statement:99118773477848588006,contains_operation_with,АО «Норд Финанс»
+bank_statement_019.txt,bank_statement:99118773477848588006,contains_operation_with,ООО «Ритм»
+bank_statement_020.txt,bank_statement:79695450090255905616,belongs_to,ООО «Бета Трейд»
+bank_statement_020.txt,bank_statement:79695450090255905616,contains_operation_with,ООО «Альфа»
+bank_statement_020.txt,bank_statement:79695450090255905616,contains_operation_with,АО «Северный капитал»
+bank_statement_020.txt,bank_statement:79695450090255905616,contains_operation_with,АО «Норд Финанс»
+bank_statement_020.txt,bank_statement:79695450090255905616,contains_operation_with,АО «Норд Финанс»
+bank_statement_020.txt,bank_statement:79695450090255905616,contains_operation_with,ООО «Прайм Системс»
+bank_statement_020.txt,bank_statement:79695450090255905616,contains_operation_with,ООО «Бизнес Ресурс»
+bank_statement_021.txt,bank_statement:69659171357852945637,belongs_to,АО «Норд Финанс»
+bank_statement_021.txt,bank_statement:69659171357852945637,contains_operation_with,ООО «Бета Трейд»
+bank_statement_021.txt,bank_statement:69659171357852945637,contains_operation_with,АО «Сибирская логистика»
+bank_statement_021.txt,bank_statement:69659171357852945637,contains_operation_with,ООО «Контур Партнер»
+bank_statement_021.txt,bank_statement:69659171357852945637,contains_operation_with,ООО «Прайм Системс»
+bank_statement_021.txt,bank_statement:69659171357852945637,contains_operation_with,АО «Каскад»
+bank_statement_021.txt,bank_statement:69659171357852945637,contains_operation_with,ООО «ФинСервис»
+bank_statement_022.txt,bank_statement:35148468536649878208,belongs_to,ООО «Бета Трейд»
+bank_statement_022.txt,bank_statement:35148468536649878208,contains_operation_with,ООО «Контур Партнер»
+bank_statement_022.txt,bank_statement:35148468536649878208,contains_operation_with,АО «Гамма Групп»
+bank_statement_022.txt,bank_statement:35148468536649878208,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_022.txt,bank_statement:35148468536649878208,contains_operation_with,АО «Каскад»
+bank_statement_023.txt,bank_statement:49363123034778660324,belongs_to,АО «Гамма Групп»
+bank_statement_023.txt,bank_statement:49363123034778660324,contains_operation_with,ООО «ТехИнвест»
+bank_statement_023.txt,bank_statement:49363123034778660324,contains_operation_with,ООО «Прайм Системс»
+bank_statement_023.txt,bank_statement:49363123034778660324,contains_operation_with,АО «Северный капитал»
+bank_statement_023.txt,bank_statement:49363123034778660324,contains_operation_with,АО «Городские системы»
+bank_statement_023.txt,bank_statement:49363123034778660324,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_023.txt,bank_statement:49363123034778660324,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_024.txt,bank_statement:98471391559636321234,belongs_to,АО «Гамма Групп»
+bank_statement_024.txt,bank_statement:98471391559636321234,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_024.txt,bank_statement:98471391559636321234,contains_operation_with,АО «Норд Финанс»
+bank_statement_024.txt,bank_statement:98471391559636321234,contains_operation_with,ООО «Альфа»
+bank_statement_024.txt,bank_statement:98471391559636321234,contains_operation_with,ООО «Бета Трейд»
+bank_statement_024.txt,bank_statement:98471391559636321234,contains_operation_with,АО «Городские системы»
+bank_statement_025.txt,bank_statement:48645183760644134327,belongs_to,ООО «Прайм Системс»
+bank_statement_025.txt,bank_statement:48645183760644134327,contains_operation_with,АО «Каскад»
+bank_statement_025.txt,bank_statement:48645183760644134327,contains_operation_with,ООО «Альфа»
+bank_statement_025.txt,bank_statement:48645183760644134327,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_025.txt,bank_statement:48645183760644134327,contains_operation_with,АО «Норд Финанс»
+bank_statement_025.txt,bank_statement:48645183760644134327,contains_operation_with,ООО «Ритм»
+bank_statement_026.txt,bank_statement:15698570027206345911,belongs_to,АО «Норд Финанс»
+bank_statement_026.txt,bank_statement:15698570027206345911,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_026.txt,bank_statement:15698570027206345911,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_026.txt,bank_statement:15698570027206345911,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_027.txt,bank_statement:66930089317342069694,belongs_to,АО «Гамма Групп»
+bank_statement_027.txt,bank_statement:66930089317342069694,contains_operation_with,ООО «Ритм»
+bank_statement_027.txt,bank_statement:66930089317342069694,contains_operation_with,АО «Норд Финанс»
+bank_statement_027.txt,bank_statement:66930089317342069694,contains_operation_with,ООО «Бизнес Ресурс»
+bank_statement_027.txt,bank_statement:66930089317342069694,contains_operation_with,ООО «ТехИнвест»
+bank_statement_028.txt,bank_statement:34362620443973597107,belongs_to,АО «Гамма Групп»
+bank_statement_028.txt,bank_statement:34362620443973597107,contains_operation_with,ООО «Бизнес Ресурс»
+bank_statement_028.txt,bank_statement:34362620443973597107,contains_operation_with,ООО «Сириус»
+bank_statement_028.txt,bank_statement:34362620443973597107,contains_operation_with,ООО «Вектор Финанс»
+bank_statement_028.txt,bank_statement:34362620443973597107,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_028.txt,bank_statement:34362620443973597107,contains_operation_with,АО «Городские системы»
+bank_statement_029.txt,bank_statement:09242875721586241502,belongs_to,АО «Гамма Групп»
+bank_statement_029.txt,bank_statement:09242875721586241502,contains_operation_with,ООО «ТехИнвест»
+bank_statement_029.txt,bank_statement:09242875721586241502,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_029.txt,bank_statement:09242875721586241502,contains_operation_with,ООО «Альфа»
+bank_statement_029.txt,bank_statement:09242875721586241502,contains_operation_with,ООО «Ритм»
+bank_statement_029.txt,bank_statement:09242875721586241502,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_029.txt,bank_statement:09242875721586241502,contains_operation_with,АО «Гамма Групп»
+bank_statement_030.txt,bank_statement:07427617075877712151,belongs_to,ООО «Прайм Системс»
+bank_statement_030.txt,bank_statement:07427617075877712151,contains_operation_with,ООО «Дельта Сервис»
+bank_statement_030.txt,bank_statement:07427617075877712151,contains_operation_with,ООО «Альфа Поставка»
+bank_statement_030.txt,bank_statement:07427617075877712151,contains_operation_with,ООО «Альфа»
+bank_statement_030.txt,bank_statement:07427617075877712151,contains_operation_with,ООО «Прайм Системс»
+bank_statement_030.txt,bank_statement:07427617075877712151,contains_operation_with,ООО «ТехИнвест»
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_001.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_001.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_001.txt,step_1,followed_by,step_2
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_001.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_001.txt,step_2,followed_by,step_3
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_001.txt,step_3,followed_by,step_4
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_001.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_001.txt,step_4,followed_by,step_5
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_001.txt,step_6,performed_by,Казначей
+financial_regulation_001.txt,step_5,followed_by,step_6
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_001.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_001.txt,step_6,followed_by,step_7
+financial_regulation_001.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_001.txt,step_7,followed_by,step_8
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_002.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_002.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_002.txt,step_1,followed_by,step_2
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_002.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_002.txt,step_2,followed_by,step_3
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_002.txt,step_3,followed_by,step_4
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_002.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_002.txt,step_4,followed_by,step_5
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_002.txt,step_6,performed_by,Казначей
+financial_regulation_002.txt,step_5,followed_by,step_6
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_002.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_002.txt,step_6,followed_by,step_7
+financial_regulation_002.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_002.txt,step_7,followed_by,step_8
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_003.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_003.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_003.txt,step_1,followed_by,step_2
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_003.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_003.txt,step_2,followed_by,step_3
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_003.txt,step_3,followed_by,step_4
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_003.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_003.txt,step_4,followed_by,step_5
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_003.txt,step_6,performed_by,Казначей
+financial_regulation_003.txt,step_5,followed_by,step_6
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_003.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_003.txt,step_6,followed_by,step_7
+financial_regulation_003.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_003.txt,step_7,followed_by,step_8
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_004.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_004.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_004.txt,step_1,followed_by,step_2
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_004.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_004.txt,step_2,followed_by,step_3
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_004.txt,step_3,followed_by,step_4
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_004.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_004.txt,step_4,followed_by,step_5
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_004.txt,step_6,performed_by,Казначей
+financial_regulation_004.txt,step_5,followed_by,step_6
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_004.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_004.txt,step_6,followed_by,step_7
+financial_regulation_004.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_004.txt,step_7,followed_by,step_8
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_005.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_005.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_005.txt,step_1,followed_by,step_2
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_005.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_005.txt,step_2,followed_by,step_3
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_005.txt,step_3,followed_by,step_4
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_005.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_005.txt,step_4,followed_by,step_5
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_005.txt,step_6,performed_by,Казначей
+financial_regulation_005.txt,step_5,followed_by,step_6
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_005.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_005.txt,step_6,followed_by,step_7
+financial_regulation_005.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_005.txt,step_7,followed_by,step_8
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_006.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_006.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_006.txt,step_1,followed_by,step_2
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_006.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_006.txt,step_2,followed_by,step_3
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_006.txt,step_3,followed_by,step_4
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_006.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_006.txt,step_4,followed_by,step_5
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_006.txt,step_6,performed_by,Казначей
+financial_regulation_006.txt,step_5,followed_by,step_6
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_006.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_006.txt,step_6,followed_by,step_7
+financial_regulation_006.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_006.txt,step_7,followed_by,step_8
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_007.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_007.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_007.txt,step_1,followed_by,step_2
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_007.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_007.txt,step_2,followed_by,step_3
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_007.txt,step_3,followed_by,step_4
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_007.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_007.txt,step_4,followed_by,step_5
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_007.txt,step_6,performed_by,Казначей
+financial_regulation_007.txt,step_5,followed_by,step_6
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_007.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_007.txt,step_6,followed_by,step_7
+financial_regulation_007.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_007.txt,step_7,followed_by,step_8
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_008.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_008.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_008.txt,step_1,followed_by,step_2
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_008.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_008.txt,step_2,followed_by,step_3
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_008.txt,step_3,followed_by,step_4
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_008.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_008.txt,step_4,followed_by,step_5
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_008.txt,step_6,performed_by,Казначей
+financial_regulation_008.txt,step_5,followed_by,step_6
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_008.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_008.txt,step_6,followed_by,step_7
+financial_regulation_008.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_008.txt,step_7,followed_by,step_8
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_009.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_009.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_009.txt,step_1,followed_by,step_2
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_009.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_009.txt,step_2,followed_by,step_3
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_009.txt,step_3,followed_by,step_4
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_009.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_009.txt,step_4,followed_by,step_5
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_009.txt,step_6,performed_by,Казначей
+financial_regulation_009.txt,step_5,followed_by,step_6
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_009.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_009.txt,step_6,followed_by,step_7
+financial_regulation_009.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_009.txt,step_7,followed_by,step_8
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_010.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_010.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_010.txt,step_1,followed_by,step_2
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_010.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_010.txt,step_2,followed_by,step_3
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_010.txt,step_3,followed_by,step_4
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_010.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_010.txt,step_4,followed_by,step_5
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_010.txt,step_6,performed_by,Казначей
+financial_regulation_010.txt,step_5,followed_by,step_6
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_010.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_010.txt,step_6,followed_by,step_7
+financial_regulation_010.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_010.txt,step_7,followed_by,step_8
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_011.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_011.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_011.txt,step_1,followed_by,step_2
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_011.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_011.txt,step_2,followed_by,step_3
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_011.txt,step_3,followed_by,step_4
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_011.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_011.txt,step_4,followed_by,step_5
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_011.txt,step_6,performed_by,Казначей
+financial_regulation_011.txt,step_5,followed_by,step_6
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_011.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_011.txt,step_6,followed_by,step_7
+financial_regulation_011.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_011.txt,step_7,followed_by,step_8
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_012.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_012.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_012.txt,step_1,followed_by,step_2
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_012.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_012.txt,step_2,followed_by,step_3
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_012.txt,step_3,followed_by,step_4
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_012.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_012.txt,step_4,followed_by,step_5
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_012.txt,step_6,performed_by,Казначей
+financial_regulation_012.txt,step_5,followed_by,step_6
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_012.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_012.txt,step_6,followed_by,step_7
+financial_regulation_012.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_012.txt,step_7,followed_by,step_8
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_013.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_013.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_013.txt,step_1,followed_by,step_2
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_013.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_013.txt,step_2,followed_by,step_3
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_013.txt,step_3,followed_by,step_4
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_013.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_013.txt,step_4,followed_by,step_5
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_013.txt,step_6,performed_by,Казначей
+financial_regulation_013.txt,step_5,followed_by,step_6
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_013.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_013.txt,step_6,followed_by,step_7
+financial_regulation_013.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_013.txt,step_7,followed_by,step_8
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_014.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_014.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_014.txt,step_1,followed_by,step_2
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_014.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_014.txt,step_2,followed_by,step_3
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_014.txt,step_3,followed_by,step_4
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_014.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_014.txt,step_4,followed_by,step_5
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_014.txt,step_6,performed_by,Казначей
+financial_regulation_014.txt,step_5,followed_by,step_6
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_014.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_014.txt,step_6,followed_by,step_7
+financial_regulation_014.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_014.txt,step_7,followed_by,step_8
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_015.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_015.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_015.txt,step_1,followed_by,step_2
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_015.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_015.txt,step_2,followed_by,step_3
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_015.txt,step_3,followed_by,step_4
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_015.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_015.txt,step_4,followed_by,step_5
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_015.txt,step_6,performed_by,Казначей
+financial_regulation_015.txt,step_5,followed_by,step_6
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_015.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_015.txt,step_6,followed_by,step_7
+financial_regulation_015.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_015.txt,step_7,followed_by,step_8
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_016.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_016.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_016.txt,step_1,followed_by,step_2
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_016.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_016.txt,step_2,followed_by,step_3
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_016.txt,step_3,followed_by,step_4
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_016.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_016.txt,step_4,followed_by,step_5
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_016.txt,step_6,performed_by,Казначей
+financial_regulation_016.txt,step_5,followed_by,step_6
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_016.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_016.txt,step_6,followed_by,step_7
+financial_regulation_016.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_016.txt,step_7,followed_by,step_8
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_017.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_017.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_017.txt,step_1,followed_by,step_2
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_017.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_017.txt,step_2,followed_by,step_3
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_017.txt,step_3,followed_by,step_4
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_017.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_017.txt,step_4,followed_by,step_5
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_017.txt,step_6,performed_by,Казначей
+financial_regulation_017.txt,step_5,followed_by,step_6
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_017.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_017.txt,step_6,followed_by,step_7
+financial_regulation_017.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_017.txt,step_7,followed_by,step_8
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_018.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_018.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_018.txt,step_1,followed_by,step_2
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_018.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_018.txt,step_2,followed_by,step_3
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_018.txt,step_3,followed_by,step_4
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_018.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_018.txt,step_4,followed_by,step_5
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_018.txt,step_6,performed_by,Казначей
+financial_regulation_018.txt,step_5,followed_by,step_6
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_018.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_018.txt,step_6,followed_by,step_7
+financial_regulation_018.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_018.txt,step_7,followed_by,step_8
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_019.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_019.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_019.txt,step_1,followed_by,step_2
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_019.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_019.txt,step_2,followed_by,step_3
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_019.txt,step_3,followed_by,step_4
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_019.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_019.txt,step_4,followed_by,step_5
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_019.txt,step_6,performed_by,Казначей
+financial_regulation_019.txt,step_5,followed_by,step_6
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_019.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_019.txt,step_6,followed_by,step_7
+financial_regulation_019.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_019.txt,step_7,followed_by,step_8
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Главный бухгалтер
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Инициатор платежа
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Казначей
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Руководитель подразделения
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,Финансовый менеджер
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,казначей
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,defines_role,финансовый менеджер
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_1
+financial_regulation_020.txt,step_1,performed_by,Инициатор платежа
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_2
+financial_regulation_020.txt,step_2,performed_by,Руководитель подразделения
+financial_regulation_020.txt,step_1,followed_by,step_2
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_3
+financial_regulation_020.txt,step_3,performed_by,Финансовый менеджер
+financial_regulation_020.txt,step_2,followed_by,step_3
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_4
+financial_regulation_020.txt,step_3,followed_by,step_4
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_5
+financial_regulation_020.txt,step_5,performed_by,Главный бухгалтер
+financial_regulation_020.txt,step_4,followed_by,step_5
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_6
+financial_regulation_020.txt,step_6,performed_by,Казначей
+financial_regulation_020.txt,step_5,followed_by,step_6
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_7
+financial_regulation_020.txt,step_7,performed_by,Финансовый менеджер
+financial_regulation_020.txt,step_6,followed_by,step_7
+financial_regulation_020.txt,financial_regulation:Порядок согласования и исполнения платежей,contains_step,step_8
+financial_regulation_020.txt,step_7,followed_by,step_8
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_counterparty,ООО «Бизнес Ресурс»
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_initiator,Кузнецова Е.В.
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_department,отдел закупок
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_amount,"170686,77 RUB"
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,has_date,06.09.2025
+free_form_financial_note_001.txt,free_form_financial_note:N-1201,based_on_contract,F-801
+free_form_financial_note_002.txt,free_form_financial_note:N-1202,has_counterparty,АО «Сибирская логистика»
+free_form_financial_note_002.txt,free_form_financial_note:N-1202,has_initiator,Петров П.П.
+free_form_financial_note_002.txt,free_form_financial_note:N-1202,has_department,отдел маркетинга
+free_form_financial_note_002.txt,free_form_financial_note:N-1202,has_amount,"892252,70 RUB"
+free_form_financial_note_002.txt,free_form_financial_note:N-1202,has_date,29.01.2026
+free_form_financial_note_002.txt,free_form_financial_note:N-1202,based_on_contract,F-802
+free_form_financial_note_003.txt,free_form_financial_note:N-1203,has_counterparty,ООО «ПромРасчет»
+free_form_financial_note_003.txt,free_form_financial_note:N-1203,has_initiator,Сидоров А.А.
+free_form_financial_note_003.txt,free_form_financial_note:N-1203,has_department,отдел закупок
+free_form_financial_note_003.txt,free_form_financial_note:N-1203,has_amount,"818922,92 RUB"
+free_form_financial_note_003.txt,free_form_financial_note:N-1203,has_date,16.12.2025
+free_form_financial_note_003.txt,free_form_financial_note:N-1203,based_on_contract,F-803
+free_form_financial_note_004.txt,free_form_financial_note:N-1204,has_counterparty,ООО «Контур Партнер»
+free_form_financial_note_004.txt,free_form_financial_note:N-1204,has_initiator,Петров П.П.
+free_form_financial_note_004.txt,free_form_financial_note:N-1204,has_department,административный отдел
+free_form_financial_note_004.txt,free_form_financial_note:N-1204,has_amount,"738030,40 RUB"
+free_form_financial_note_004.txt,free_form_financial_note:N-1204,has_date,24.02.2026
+free_form_financial_note_004.txt,free_form_financial_note:N-1204,based_on_contract,F-804
+free_form_financial_note_005.txt,free_form_financial_note:N-1205,has_counterparty,ООО «Вектор Финанс»
+free_form_financial_note_005.txt,free_form_financial_note:N-1205,has_initiator,Петров П.П.
+free_form_financial_note_005.txt,free_form_financial_note:N-1205,has_department,отдел закупок
+free_form_financial_note_005.txt,free_form_financial_note:N-1205,has_amount,"780710,57 RUB"
+free_form_financial_note_005.txt,free_form_financial_note:N-1205,has_date,26.09.2025
+free_form_financial_note_005.txt,free_form_financial_note:N-1205,based_on_contract,F-805
+free_form_financial_note_006.txt,free_form_financial_note:N-1206,has_counterparty,ООО «Вектор Финанс»
+free_form_financial_note_006.txt,free_form_financial_note:N-1206,has_initiator,Смирнова О.Н.
+free_form_financial_note_006.txt,free_form_financial_note:N-1206,has_department,IT-отдел
+free_form_financial_note_006.txt,free_form_financial_note:N-1206,has_amount,"361229,22 RUB"
+free_form_financial_note_006.txt,free_form_financial_note:N-1206,has_date,05.09.2025
+free_form_financial_note_006.txt,free_form_financial_note:N-1206,based_on_contract,F-806
+free_form_financial_note_007.txt,free_form_financial_note:N-1207,has_counterparty,ООО «ПромРасчет»
+free_form_financial_note_007.txt,free_form_financial_note:N-1207,has_initiator,Смирнова О.Н.
+free_form_financial_note_007.txt,free_form_financial_note:N-1207,has_department,IT-отдел
+free_form_financial_note_007.txt,free_form_financial_note:N-1207,has_amount,"76437,29 RUB"
+free_form_financial_note_007.txt,free_form_financial_note:N-1207,has_date,26.03.2026
+free_form_financial_note_007.txt,free_form_financial_note:N-1207,based_on_contract,F-807
+free_form_financial_note_008.txt,free_form_financial_note:N-1208,has_counterparty,ООО «Вектор Финанс»
+free_form_financial_note_008.txt,free_form_financial_note:N-1208,has_initiator,Иванов И.И.
+free_form_financial_note_008.txt,free_form_financial_note:N-1208,has_department,отдел маркетинга
+free_form_financial_note_008.txt,free_form_financial_note:N-1208,has_amount,"263798,37 RUB"
+free_form_financial_note_008.txt,free_form_financial_note:N-1208,has_date,03.01.2026
+free_form_financial_note_008.txt,free_form_financial_note:N-1208,based_on_contract,F-808
+free_form_financial_note_009.txt,free_form_financial_note:N-1209,has_counterparty,ООО «Альфа Поставка»
+free_form_financial_note_009.txt,free_form_financial_note:N-1209,has_initiator,Сидоров А.А.
+free_form_financial_note_009.txt,free_form_financial_note:N-1209,has_department,отдел маркетинга
+free_form_financial_note_009.txt,free_form_financial_note:N-1209,has_amount,"680980,84 RUB"
+free_form_financial_note_009.txt,free_form_financial_note:N-1209,has_date,07.04.2026
+free_form_financial_note_009.txt,free_form_financial_note:N-1209,based_on_contract,F-809
+free_form_financial_note_010.txt,free_form_financial_note:N-1210,has_counterparty,ООО «ФинСервис»
+free_form_financial_note_010.txt,free_form_financial_note:N-1210,has_initiator,Кузнецова Е.В.
+free_form_financial_note_010.txt,free_form_financial_note:N-1210,has_department,отдел закупок
+free_form_financial_note_010.txt,free_form_financial_note:N-1210,has_amount,"744312,58 RUB"
+free_form_financial_note_010.txt,free_form_financial_note:N-1210,has_date,04.04.2026
+free_form_financial_note_010.txt,free_form_financial_note:N-1210,based_on_contract,F-810
+free_form_financial_note_011.txt,free_form_financial_note:N-1211,has_counterparty,АО «Северный капитал»
+free_form_financial_note_011.txt,free_form_financial_note:N-1211,has_initiator,Смирнова О.Н.
+free_form_financial_note_011.txt,free_form_financial_note:N-1211,has_department,IT-отдел
+free_form_financial_note_011.txt,free_form_financial_note:N-1211,has_amount,"116721,70 RUB"
+free_form_financial_note_011.txt,free_form_financial_note:N-1211,has_date,08.01.2026
+free_form_financial_note_011.txt,free_form_financial_note:N-1211,based_on_contract,F-811
+free_form_financial_note_012.txt,free_form_financial_note:N-1212,has_counterparty,ООО «ПромРасчет»
+free_form_financial_note_012.txt,free_form_financial_note:N-1212,has_initiator,Сидоров А.А.
+free_form_financial_note_012.txt,free_form_financial_note:N-1212,has_department,отдел закупок
+free_form_financial_note_012.txt,free_form_financial_note:N-1212,has_amount,"503190,24 RUB"
+free_form_financial_note_012.txt,free_form_financial_note:N-1212,has_date,15.03.2026
+free_form_financial_note_012.txt,free_form_financial_note:N-1212,based_on_contract,F-812
+free_form_financial_note_013.txt,free_form_financial_note:N-1213,has_counterparty,ООО «Бизнес Ресурс»
+free_form_financial_note_013.txt,free_form_financial_note:N-1213,has_initiator,Петров П.П.
+free_form_financial_note_013.txt,free_form_financial_note:N-1213,has_department,IT-отдел
+free_form_financial_note_013.txt,free_form_financial_note:N-1213,has_amount,"209824,17 RUB"
+free_form_financial_note_013.txt,free_form_financial_note:N-1213,has_date,06.04.2026
+free_form_financial_note_013.txt,free_form_financial_note:N-1213,based_on_contract,F-813
+free_form_financial_note_014.txt,free_form_financial_note:N-1214,has_counterparty,АО «Сибирская логистика»
+free_form_financial_note_014.txt,free_form_financial_note:N-1214,has_initiator,Сидоров А.А.
+free_form_financial_note_014.txt,free_form_financial_note:N-1214,has_department,административный отдел
+free_form_financial_note_014.txt,free_form_financial_note:N-1214,has_amount,"180267,63 RUB"
+free_form_financial_note_014.txt,free_form_financial_note:N-1214,has_date,08.01.2026
+free_form_financial_note_014.txt,free_form_financial_note:N-1214,based_on_contract,F-814
+free_form_financial_note_015.txt,free_form_financial_note:N-1215,has_counterparty,ООО «Бизнес Ресурс»
+free_form_financial_note_015.txt,free_form_financial_note:N-1215,has_initiator,Петров П.П.
+free_form_financial_note_015.txt,free_form_financial_note:N-1215,has_department,отдел маркетинга
+free_form_financial_note_015.txt,free_form_financial_note:N-1215,has_amount,"742134,42 RUB"
+free_form_financial_note_015.txt,free_form_financial_note:N-1215,has_date,12.03.2026
+free_form_financial_note_015.txt,free_form_financial_note:N-1215,based_on_contract,F-815
+free_form_financial_note_016.txt,free_form_financial_note:N-1216,has_counterparty,ООО «ТехИнвест»
+free_form_financial_note_016.txt,free_form_financial_note:N-1216,has_initiator,Кузнецова Е.В.
+free_form_financial_note_016.txt,free_form_financial_note:N-1216,has_department,отдел закупок
+free_form_financial_note_016.txt,free_form_financial_note:N-1216,has_amount,"933526,12 RUB"
+free_form_financial_note_016.txt,free_form_financial_note:N-1216,has_date,27.12.2025
+free_form_financial_note_016.txt,free_form_financial_note:N-1216,based_on_contract,F-816
+free_form_financial_note_017.txt,free_form_financial_note:N-1217,has_counterparty,ООО «ФинСервис»
+free_form_financial_note_017.txt,free_form_financial_note:N-1217,has_initiator,Кузнецова Е.В.
+free_form_financial_note_017.txt,free_form_financial_note:N-1217,has_department,отдел маркетинга
+free_form_financial_note_017.txt,free_form_financial_note:N-1217,has_amount,"24600,51 RUB"
+free_form_financial_note_017.txt,free_form_financial_note:N-1217,has_date,17.03.2026
+free_form_financial_note_017.txt,free_form_financial_note:N-1217,based_on_contract,F-817
+free_form_financial_note_018.txt,free_form_financial_note:N-1218,has_counterparty,ООО «Бизнес Ресурс»
+free_form_financial_note_018.txt,free_form_financial_note:N-1218,has_initiator,Сидоров А.А.
+free_form_financial_note_018.txt,free_form_financial_note:N-1218,has_department,отдел закупок
+free_form_financial_note_018.txt,free_form_financial_note:N-1218,has_amount,"173573,32 RUB"
+free_form_financial_note_018.txt,free_form_financial_note:N-1218,has_date,17.03.2026
+free_form_financial_note_018.txt,free_form_financial_note:N-1218,based_on_contract,F-818
+free_form_financial_note_019.txt,free_form_financial_note:N-1219,has_counterparty,ООО «ПромРасчет»
+free_form_financial_note_019.txt,free_form_financial_note:N-1219,has_initiator,Смирнова О.Н.
+free_form_financial_note_019.txt,free_form_financial_note:N-1219,has_department,IT-отдел
+free_form_financial_note_019.txt,free_form_financial_note:N-1219,has_amount,"960745,43 RUB"
+free_form_financial_note_019.txt,free_form_financial_note:N-1219,has_date,09.02.2026
+free_form_financial_note_019.txt,free_form_financial_note:N-1219,based_on_contract,F-819
+free_form_financial_note_020.txt,free_form_financial_note:N-1220,has_counterparty,ООО «ТехИнвест»
+free_form_financial_note_020.txt,free_form_financial_note:N-1220,has_initiator,Смирнова О.Н.
+free_form_financial_note_020.txt,free_form_financial_note:N-1220,has_department,административный отдел
+free_form_financial_note_020.txt,free_form_financial_note:N-1220,has_amount,"731703,09 RUB"
+free_form_financial_note_020.txt,free_form_financial_note:N-1220,has_date,04.03.2026
+free_form_financial_note_020.txt,free_form_financial_note:N-1220,based_on_contract,F-820
+invoice_001.txt,invoice:1001,has_supplier,АО «Северный капитал»
+invoice_001.txt,invoice:1001,has_buyer,ООО «Альфа»
+invoice_001.txt,invoice:1001,has_amount,"230398,36 RUB"
+invoice_001.txt,invoice:1001,has_date,15.01.2026
+invoice_001.txt,invoice:1001,based_on_contract,201
+invoice_002.txt,invoice:1002,has_supplier,ООО «Вектор Финанс»
+invoice_002.txt,invoice:1002,has_buyer,АО «Гамма Групп»
+invoice_002.txt,invoice:1002,has_amount,"969890,03 RUB"
+invoice_002.txt,invoice:1002,has_date,25.08.2025
+invoice_002.txt,invoice:1002,based_on_contract,202
+invoice_003.txt,invoice:1003,has_supplier,ООО «ПромРасчет»
+invoice_003.txt,invoice:1003,has_buyer,АО «Каскад»
+invoice_003.txt,invoice:1003,has_amount,"592981,52 RUB"
+invoice_003.txt,invoice:1003,has_date,03.02.2026
+invoice_003.txt,invoice:1003,based_on_contract,203
+invoice_004.txt,invoice:1004,has_supplier,ООО «ТехИнвест»
+invoice_004.txt,invoice:1004,has_buyer,ООО «Прайм Системс»
+invoice_004.txt,invoice:1004,has_amount,"73491,23 RUB"
+invoice_004.txt,invoice:1004,has_date,19.03.2026
+invoice_004.txt,invoice:1004,based_on_contract,204
+invoice_005.txt,invoice:1005,has_supplier,ООО «Контур Партнер»
+invoice_005.txt,invoice:1005,has_buyer,ООО «Бета Трейд»
+invoice_005.txt,invoice:1005,has_amount,"14478,49 EUR"
+invoice_005.txt,invoice:1005,has_date,03.08.2025
+invoice_005.txt,invoice:1005,based_on_contract,205
+invoice_006.txt,invoice:1006,has_supplier,АО «Северный капитал»
+invoice_006.txt,invoice:1006,has_buyer,АО «Гамма Групп»
+invoice_006.txt,invoice:1006,has_amount,"577121,73 RUB"
+invoice_006.txt,invoice:1006,has_date,07.10.2025
+invoice_006.txt,invoice:1006,based_on_contract,206
+invoice_007.txt,invoice:1007,has_supplier,ООО «ФинСервис»
+invoice_007.txt,invoice:1007,has_buyer,ООО «Сириус»
+invoice_007.txt,invoice:1007,has_amount,"17421,94 EUR"
+invoice_007.txt,invoice:1007,has_date,01.01.2025
+invoice_007.txt,invoice:1007,based_on_contract,207
+invoice_008.txt,invoice:1008,has_supplier,ООО «Вектор Финанс»
+invoice_008.txt,invoice:1008,has_buyer,АО «Гамма Групп»
+invoice_008.txt,invoice:1008,has_amount,"12042,11 EUR"
+invoice_008.txt,invoice:1008,has_date,16.02.2026
+invoice_008.txt,invoice:1008,based_on_contract,208
+invoice_009.txt,invoice:1009,has_supplier,АО «Сибирская логистика»
+invoice_009.txt,invoice:1009,has_buyer,ООО «Альфа»
+invoice_009.txt,invoice:1009,has_amount,"18325,19 USD"
+invoice_009.txt,invoice:1009,has_date,19.07.2025
+invoice_009.txt,invoice:1009,based_on_contract,209
+invoice_010.txt,invoice:1010,has_supplier,ООО «Контур Партнер»
+invoice_010.txt,invoice:1010,has_buyer,ООО «Альфа»
+invoice_010.txt,invoice:1010,has_amount,"16808,82 USD"
+invoice_010.txt,invoice:1010,has_date,27.06.2025
+invoice_010.txt,invoice:1010,based_on_contract,210
+invoice_011.txt,invoice:1011,has_supplier,ООО «Бизнес Ресурс»
+invoice_011.txt,invoice:1011,has_buyer,ООО «Сириус»
+invoice_011.txt,invoice:1011,has_amount,"354497,16 RUB"
+invoice_011.txt,invoice:1011,has_date,17.01.2026
+invoice_011.txt,invoice:1011,based_on_contract,211
+invoice_012.txt,invoice:1012,has_supplier,АО «Сибирская логистика»
+invoice_012.txt,invoice:1012,has_buyer,ООО «Прайм Системс»
+invoice_012.txt,invoice:1012,has_amount,"8190,20 USD"
+invoice_012.txt,invoice:1012,has_date,02.06.2025
+invoice_012.txt,invoice:1012,based_on_contract,212
+invoice_013.txt,invoice:1013,has_supplier,ООО «ПромРасчет»
+invoice_013.txt,invoice:1013,has_buyer,ООО «Прайм Системс»
+invoice_013.txt,invoice:1013,has_amount,"22968,96 USD"
+invoice_013.txt,invoice:1013,has_date,23.09.2025
+invoice_013.txt,invoice:1013,based_on_contract,213
+invoice_014.txt,invoice:1014,has_supplier,АО «Сибирская логистика»
+invoice_014.txt,invoice:1014,has_buyer,АО «Каскад»
+invoice_014.txt,invoice:1014,has_amount,"904602,76 RUB"
+invoice_014.txt,invoice:1014,has_date,16.03.2025
+invoice_014.txt,invoice:1014,based_on_contract,214
+invoice_015.txt,invoice:1015,has_supplier,АО «Городские системы»
+invoice_015.txt,invoice:1015,has_buyer,ООО «Дельта Сервис»
+invoice_015.txt,invoice:1015,has_amount,"24475,77 USD"
+invoice_015.txt,invoice:1015,has_date,18.01.2026
+invoice_015.txt,invoice:1015,based_on_contract,215
+invoice_016.txt,invoice:1016,has_supplier,ООО «Вектор Финанс»
+invoice_016.txt,invoice:1016,has_buyer,ООО «Дельта Сервис»
+invoice_016.txt,invoice:1016,has_amount,"621259,42 RUB"
+invoice_016.txt,invoice:1016,has_date,14.11.2025
+invoice_016.txt,invoice:1016,based_on_contract,216
+invoice_017.txt,invoice:1017,has_supplier,ООО «Бизнес Ресурс»
+invoice_017.txt,invoice:1017,has_buyer,АО «Каскад»
+invoice_017.txt,invoice:1017,has_amount,"869424,30 RUB"
+invoice_017.txt,invoice:1017,has_date,03.08.2025
+invoice_017.txt,invoice:1017,based_on_contract,217
+invoice_018.txt,invoice:1018,has_supplier,АО «Сибирская логистика»
+invoice_018.txt,invoice:1018,has_buyer,АО «Каскад»
+invoice_018.txt,invoice:1018,has_amount,"716789,49 RUB"
+invoice_018.txt,invoice:1018,has_date,24.04.2025
+invoice_018.txt,invoice:1018,based_on_contract,218
+invoice_019.txt,invoice:1019,has_supplier,АО «Городские системы»
+invoice_019.txt,invoice:1019,has_buyer,ООО «Ритм»
+invoice_019.txt,invoice:1019,has_amount,"572691,37 RUB"
+invoice_019.txt,invoice:1019,has_date,09.06.2025
+invoice_019.txt,invoice:1019,based_on_contract,219
+invoice_020.txt,invoice:1020,has_supplier,ООО «Альфа Поставка»
+invoice_020.txt,invoice:1020,has_buyer,ООО «Орион»
+invoice_020.txt,invoice:1020,has_amount,"24623,58 USD"
+invoice_020.txt,invoice:1020,has_date,24.01.2025
+invoice_020.txt,invoice:1020,based_on_contract,220
+invoice_021.txt,invoice:1021,has_supplier,АО «Городские системы»
+invoice_021.txt,invoice:1021,has_buyer,ООО «Дельта Сервис»
+invoice_021.txt,invoice:1021,has_amount,"748607,76 RUB"
+invoice_021.txt,invoice:1021,has_date,30.03.2025
+invoice_021.txt,invoice:1021,based_on_contract,221
+invoice_022.txt,invoice:1022,has_supplier,ООО «Бизнес Ресурс»
+invoice_022.txt,invoice:1022,has_buyer,ООО «Бета Трейд»
+invoice_022.txt,invoice:1022,has_amount,"17216,78 EUR"
+invoice_022.txt,invoice:1022,has_date,18.06.2025
+invoice_022.txt,invoice:1022,based_on_contract,222
+invoice_023.txt,invoice:1023,has_supplier,АО «Сибирская логистика»
+invoice_023.txt,invoice:1023,has_buyer,ООО «Орион»
+invoice_023.txt,invoice:1023,has_amount,"13564,53 EUR"
+invoice_023.txt,invoice:1023,has_date,03.02.2026
+invoice_023.txt,invoice:1023,based_on_contract,223
+invoice_024.txt,invoice:1024,has_supplier,АО «Сибирская логистика»
+invoice_024.txt,invoice:1024,has_buyer,ООО «Ритм»
+invoice_024.txt,invoice:1024,has_amount,"14716,15 EUR"
+invoice_024.txt,invoice:1024,has_date,02.10.2025
+invoice_024.txt,invoice:1024,based_on_contract,224
+invoice_025.txt,invoice:1025,has_supplier,АО «Сибирская логистика»
+invoice_025.txt,invoice:1025,has_buyer,ООО «Сириус»
+invoice_025.txt,invoice:1025,has_amount,"17548,06 USD"
+invoice_025.txt,invoice:1025,has_date,23.06.2025
+invoice_025.txt,invoice:1025,based_on_contract,225
+invoice_026.txt,invoice:1026,has_supplier,АО «Северный капитал»
+invoice_026.txt,invoice:1026,has_buyer,ООО «Орион»
+invoice_026.txt,invoice:1026,has_amount,"5992,60 USD"
+invoice_026.txt,invoice:1026,has_date,01.02.2026
+invoice_026.txt,invoice:1026,based_on_contract,226
+invoice_027.txt,invoice:1027,has_supplier,ООО «Бизнес Ресурс»
+invoice_027.txt,invoice:1027,has_buyer,АО «Каскад»
+invoice_027.txt,invoice:1027,has_amount,"204431,35 RUB"
+invoice_027.txt,invoice:1027,has_date,26.05.2025
+invoice_027.txt,invoice:1027,based_on_contract,227
+invoice_028.txt,invoice:1028,has_supplier,ООО «Вектор Финанс»
+invoice_028.txt,invoice:1028,has_buyer,АО «Гамма Групп»
+invoice_028.txt,invoice:1028,has_amount,"18251,31 EUR"
+invoice_028.txt,invoice:1028,has_date,21.02.2026
+invoice_028.txt,invoice:1028,based_on_contract,228
+invoice_029.txt,invoice:1029,has_supplier,ООО «Альфа Поставка»
+invoice_029.txt,invoice:1029,has_buyer,ООО «Прайм Системс»
+invoice_029.txt,invoice:1029,has_amount,"4182,70 EUR"
+invoice_029.txt,invoice:1029,has_date,18.03.2025
+invoice_029.txt,invoice:1029,based_on_contract,229
+invoice_030.txt,invoice:1030,has_supplier,ООО «Контур Партнер»
+invoice_030.txt,invoice:1030,has_buyer,ООО «Прайм Системс»
+invoice_030.txt,invoice:1030,has_amount,"553553,62 RUB"
+invoice_030.txt,invoice:1030,has_date,09.04.2025
+invoice_030.txt,invoice:1030,based_on_contract,230
+invoice_031.txt,invoice:1031,has_supplier,АО «Сибирская логистика»
+invoice_031.txt,invoice:1031,has_buyer,АО «Гамма Групп»
+invoice_031.txt,invoice:1031,has_amount,"23942,82 RUB"
+invoice_031.txt,invoice:1031,has_date,19.01.2026
+invoice_031.txt,invoice:1031,based_on_contract,231
+invoice_032.txt,invoice:1032,has_supplier,АО «Сибирская логистика»
+invoice_032.txt,invoice:1032,has_buyer,ООО «Ритм»
+invoice_032.txt,invoice:1032,has_amount,"22889,68 EUR"
+invoice_032.txt,invoice:1032,has_date,11.07.2025
+invoice_032.txt,invoice:1032,based_on_contract,232
+invoice_033.txt,invoice:1033,has_supplier,ООО «ПромРасчет»
+invoice_033.txt,invoice:1033,has_buyer,АО «Норд Финанс»
+invoice_033.txt,invoice:1033,has_amount,"10312,02 EUR"
+invoice_033.txt,invoice:1033,has_date,02.03.2025
+invoice_033.txt,invoice:1033,based_on_contract,233
+invoice_034.txt,invoice:1034,has_supplier,ООО «ТехИнвест»
+invoice_034.txt,invoice:1034,has_buyer,АО «Гамма Групп»
+invoice_034.txt,invoice:1034,has_amount,"743011,53 RUB"
+invoice_034.txt,invoice:1034,has_date,03.06.2025
+invoice_034.txt,invoice:1034,based_on_contract,234
+invoice_035.txt,invoice:1035,has_supplier,ООО «Контур Партнер»
+invoice_035.txt,invoice:1035,has_buyer,ООО «Дельта Сервис»
+invoice_035.txt,invoice:1035,has_amount,"266647,02 RUB"
+invoice_035.txt,invoice:1035,has_date,15.01.2026
+invoice_035.txt,invoice:1035,based_on_contract,235
+invoice_036.txt,invoice:1036,has_supplier,АО «Городские системы»
+invoice_036.txt,invoice:1036,has_buyer,АО «Норд Финанс»
+invoice_036.txt,invoice:1036,has_amount,"374994,78 RUB"
+invoice_036.txt,invoice:1036,has_date,17.05.2025
+invoice_036.txt,invoice:1036,based_on_contract,236
+invoice_037.txt,invoice:1037,has_supplier,АО «Сибирская логистика»
+invoice_037.txt,invoice:1037,has_buyer,ООО «Прайм Системс»
+invoice_037.txt,invoice:1037,has_amount,"23575,66 EUR"
+invoice_037.txt,invoice:1037,has_date,27.04.2025
+invoice_037.txt,invoice:1037,based_on_contract,237
+invoice_038.txt,invoice:1038,has_supplier,ООО «Бизнес Ресурс»
+invoice_038.txt,invoice:1038,has_buyer,ООО «Орион»
+invoice_038.txt,invoice:1038,has_amount,"15170,11 USD"
+invoice_038.txt,invoice:1038,has_date,07.05.2025
+invoice_038.txt,invoice:1038,based_on_contract,238
+invoice_039.txt,invoice:1039,has_supplier,АО «Северный капитал»
+invoice_039.txt,invoice:1039,has_buyer,ООО «Дельта Сервис»
+invoice_039.txt,invoice:1039,has_amount,"175516,65 RUB"
+invoice_039.txt,invoice:1039,has_date,03.12.2025
+invoice_039.txt,invoice:1039,based_on_contract,239
+invoice_040.txt,invoice:1040,has_supplier,ООО «Контур Партнер»
+invoice_040.txt,invoice:1040,has_buyer,ООО «Дельта Сервис»
+invoice_040.txt,invoice:1040,has_amount,"10209,83 USD"
+invoice_040.txt,invoice:1040,has_date,19.08.2025
+invoice_040.txt,invoice:1040,based_on_contract,240
+invoice_041.txt,invoice:1041,has_supplier,ООО «Альфа Поставка»
+invoice_041.txt,invoice:1041,has_buyer,ООО «Прайм Системс»
+invoice_041.txt,invoice:1041,has_amount,"10858,26 USD"
+invoice_041.txt,invoice:1041,has_date,29.07.2025
+invoice_041.txt,invoice:1041,based_on_contract,241
+invoice_042.txt,invoice:1042,has_supplier,АО «Городские системы»
+invoice_042.txt,invoice:1042,has_buyer,АО «Гамма Групп»
+invoice_042.txt,invoice:1042,has_amount,"156124,92 RUB"
+invoice_042.txt,invoice:1042,has_date,26.12.2025
+invoice_042.txt,invoice:1042,based_on_contract,242
+invoice_043.txt,invoice:1043,has_supplier,ООО «ФинСервис»
+invoice_043.txt,invoice:1043,has_buyer,ООО «Дельта Сервис»
+invoice_043.txt,invoice:1043,has_amount,"587900,71 RUB"
+invoice_043.txt,invoice:1043,has_date,02.09.2025
+invoice_043.txt,invoice:1043,based_on_contract,243
+invoice_044.txt,invoice:1044,has_supplier,ООО «Вектор Финанс»
+invoice_044.txt,invoice:1044,has_buyer,ООО «Прайм Системс»
+invoice_044.txt,invoice:1044,has_amount,"524796,47 RUB"
+invoice_044.txt,invoice:1044,has_date,23.11.2025
+invoice_044.txt,invoice:1044,based_on_contract,244
+invoice_045.txt,invoice:1045,has_supplier,ООО «ПромРасчет»
+invoice_045.txt,invoice:1045,has_buyer,ООО «Орион»
+invoice_045.txt,invoice:1045,has_amount,"338285,64 RUB"
+invoice_045.txt,invoice:1045,has_date,11.01.2026
+invoice_045.txt,invoice:1045,based_on_contract,245
+invoice_046.txt,invoice:1046,has_supplier,ООО «Бизнес Ресурс»
+invoice_046.txt,invoice:1046,has_buyer,ООО «Ритм»
+invoice_046.txt,invoice:1046,has_amount,"19203,67 EUR"
+invoice_046.txt,invoice:1046,has_date,10.09.2025
+invoice_046.txt,invoice:1046,based_on_contract,246
+invoice_047.txt,invoice:1047,has_supplier,АО «Городские системы»
+invoice_047.txt,invoice:1047,has_buyer,ООО «Бета Трейд»
+invoice_047.txt,invoice:1047,has_amount,"812463,15 RUB"
+invoice_047.txt,invoice:1047,has_date,16.02.2025
+invoice_047.txt,invoice:1047,based_on_contract,247
+invoice_048.txt,invoice:1048,has_supplier,АО «Сибирская логистика»
+invoice_048.txt,invoice:1048,has_buyer,ООО «Сириус»
+invoice_048.txt,invoice:1048,has_amount,"2275,69 USD"
+invoice_048.txt,invoice:1048,has_date,28.03.2026
+invoice_048.txt,invoice:1048,based_on_contract,248
+invoice_049.txt,invoice:1049,has_supplier,ООО «Альфа Поставка»
+invoice_049.txt,invoice:1049,has_buyer,ООО «Прайм Системс»
+invoice_049.txt,invoice:1049,has_amount,"5675,44 EUR"
+invoice_049.txt,invoice:1049,has_date,01.01.2025
+invoice_049.txt,invoice:1049,based_on_contract,249
+invoice_050.txt,invoice:1050,has_supplier,ООО «ТехИнвест»
+invoice_050.txt,invoice:1050,has_buyer,ООО «Прайм Системс»
+invoice_050.txt,invoice:1050,has_amount,"868592,68 RUB"
+invoice_050.txt,invoice:1050,has_date,11.01.2026
+invoice_050.txt,invoice:1050,based_on_contract,250
+invoice_051.txt,invoice:1051,has_supplier,АО «Сибирская логистика»
+invoice_051.txt,invoice:1051,has_buyer,ООО «Бета Трейд»
+invoice_051.txt,invoice:1051,has_amount,"12636,14 USD"
+invoice_051.txt,invoice:1051,has_date,07.06.2025
+invoice_051.txt,invoice:1051,based_on_contract,251
+invoice_052.txt,invoice:1052,has_supplier,АО «Городские системы»
+invoice_052.txt,invoice:1052,has_buyer,АО «Каскад»
+invoice_052.txt,invoice:1052,has_amount,"15019,34 EUR"
+invoice_052.txt,invoice:1052,has_date,23.08.2025
+invoice_052.txt,invoice:1052,based_on_contract,252
+invoice_053.txt,invoice:1053,has_supplier,ООО «Контур Партнер»
+invoice_053.txt,invoice:1053,has_buyer,ООО «Альфа»
+invoice_053.txt,invoice:1053,has_amount,"822682,49 RUB"
+invoice_053.txt,invoice:1053,has_date,30.03.2025
+invoice_053.txt,invoice:1053,based_on_contract,253
+invoice_054.txt,invoice:1054,has_supplier,АО «Городские системы»
+invoice_054.txt,invoice:1054,has_buyer,ООО «Бета Трейд»
+invoice_054.txt,invoice:1054,has_amount,"968768,33 RUB"
+invoice_054.txt,invoice:1054,has_date,04.09.2025
+invoice_054.txt,invoice:1054,based_on_contract,254
+invoice_055.txt,invoice:1055,has_supplier,ООО «ПромРасчет»
+invoice_055.txt,invoice:1055,has_buyer,АО «Гамма Групп»
+invoice_055.txt,invoice:1055,has_amount,"24690,04 USD"
+invoice_055.txt,invoice:1055,has_date,13.04.2025
+invoice_055.txt,invoice:1055,based_on_contract,255
+invoice_056.txt,invoice:1056,has_supplier,ООО «Вектор Финанс»
+invoice_056.txt,invoice:1056,has_buyer,ООО «Альфа»
+invoice_056.txt,invoice:1056,has_amount,"133851,31 RUB"
+invoice_056.txt,invoice:1056,has_date,29.10.2025
+invoice_056.txt,invoice:1056,based_on_contract,256
+invoice_057.txt,invoice:1057,has_supplier,АО «Городские системы»
+invoice_057.txt,invoice:1057,has_buyer,ООО «Орион»
+invoice_057.txt,invoice:1057,has_amount,"799717,17 RUB"
+invoice_057.txt,invoice:1057,has_date,26.08.2025
+invoice_057.txt,invoice:1057,based_on_contract,257
+invoice_058.txt,invoice:1058,has_supplier,ООО «ПромРасчет»
+invoice_058.txt,invoice:1058,has_buyer,АО «Каскад»
+invoice_058.txt,invoice:1058,has_amount,"635879,76 RUB"
+invoice_058.txt,invoice:1058,has_date,10.11.2025
+invoice_058.txt,invoice:1058,based_on_contract,258
+invoice_059.txt,invoice:1059,has_supplier,АО «Сибирская логистика»
+invoice_059.txt,invoice:1059,has_buyer,АО «Гамма Групп»
+invoice_059.txt,invoice:1059,has_amount,"3388,47 USD"
+invoice_059.txt,invoice:1059,has_date,25.02.2026
+invoice_059.txt,invoice:1059,based_on_contract,259
+invoice_060.txt,invoice:1060,has_supplier,АО «Сибирская логистика»
+invoice_060.txt,invoice:1060,has_buyer,ООО «Ритм»
+invoice_060.txt,invoice:1060,has_amount,"17116,69 USD"
+invoice_060.txt,invoice:1060,has_date,20.10.2025
+invoice_060.txt,invoice:1060,based_on_contract,260
+payment_order_001.txt,payment_order:3001,has_payer,ООО «Альфа»
+payment_order_001.txt,payment_order:3001,has_receiver,ООО «Бизнес Ресурс»
+payment_order_001.txt,payment_order:3001,has_amount,"53542,67 RUB"
+payment_order_001.txt,payment_order:3001,has_date,25.10.2025
+payment_order_001.txt,payment_order:3001,based_on_contract,501
+payment_order_001.txt,payment_order:3001,has_status,исполнено
+payment_order_002.txt,payment_order:3002,has_payer,АО «Норд Финанс»
+payment_order_002.txt,payment_order:3002,has_receiver,ООО «ТехИнвест»
+payment_order_002.txt,payment_order:3002,has_amount,"7009,49 USD"
+payment_order_002.txt,payment_order:3002,has_date,28.04.2025
+payment_order_002.txt,payment_order:3002,based_on_contract,502
+payment_order_002.txt,payment_order:3002,has_status,исполнено
+payment_order_003.txt,payment_order:3003,has_payer,ООО «Сириус»
+payment_order_003.txt,payment_order:3003,has_receiver,ООО «ТехИнвест»
+payment_order_003.txt,payment_order:3003,has_amount,"11279,21 USD"
+payment_order_003.txt,payment_order:3003,has_date,17.10.2025
+payment_order_003.txt,payment_order:3003,based_on_contract,503
+payment_order_003.txt,payment_order:3003,has_status,исполнено
+payment_order_004.txt,payment_order:3004,has_payer,АО «Каскад»
+payment_order_004.txt,payment_order:3004,has_receiver,АО «Северный капитал»
+payment_order_004.txt,payment_order:3004,has_amount,"737106,21 RUB"
+payment_order_004.txt,payment_order:3004,has_date,04.08.2025
+payment_order_004.txt,payment_order:3004,based_on_contract,504
+payment_order_004.txt,payment_order:3004,has_status,исполнено
+payment_order_005.txt,payment_order:3005,has_payer,ООО «Ритм»
+payment_order_005.txt,payment_order:3005,has_receiver,ООО «ПромРасчет»
+payment_order_005.txt,payment_order:3005,has_amount,"9620,74 EUR"
+payment_order_005.txt,payment_order:3005,has_date,15.12.2025
+payment_order_005.txt,payment_order:3005,based_on_contract,505
+payment_order_005.txt,payment_order:3005,has_status,исполнено
+payment_order_006.txt,payment_order:3006,has_payer,ООО «Прайм Системс»
+payment_order_006.txt,payment_order:3006,has_receiver,ООО «ПромРасчет»
+payment_order_006.txt,payment_order:3006,has_amount,"6204,02 USD"
+payment_order_006.txt,payment_order:3006,has_date,04.09.2025
+payment_order_006.txt,payment_order:3006,based_on_contract,506
+payment_order_006.txt,payment_order:3006,has_status,исполнено
+payment_order_007.txt,payment_order:3007,has_payer,АО «Каскад»
+payment_order_007.txt,payment_order:3007,has_receiver,АО «Городские системы»
+payment_order_007.txt,payment_order:3007,has_amount,"573379,33 RUB"
+payment_order_007.txt,payment_order:3007,has_date,15.03.2026
+payment_order_007.txt,payment_order:3007,based_on_contract,507
+payment_order_007.txt,payment_order:3007,has_status,исполнено
+payment_order_008.txt,payment_order:3008,has_payer,АО «Гамма Групп»
+payment_order_008.txt,payment_order:3008,has_receiver,ООО «ТехИнвест»
+payment_order_008.txt,payment_order:3008,has_amount,"56634,28 RUB"
+payment_order_008.txt,payment_order:3008,has_date,12.03.2025
+payment_order_008.txt,payment_order:3008,based_on_contract,508
+payment_order_008.txt,payment_order:3008,has_status,исполнено
+payment_order_009.txt,payment_order:3009,has_payer,АО «Гамма Групп»
+payment_order_009.txt,payment_order:3009,has_receiver,АО «Северный капитал»
+payment_order_009.txt,payment_order:3009,has_amount,"519416,45 RUB"
+payment_order_009.txt,payment_order:3009,has_date,09.03.2025
+payment_order_009.txt,payment_order:3009,based_on_contract,509
+payment_order_009.txt,payment_order:3009,has_status,исполнено
+payment_order_010.txt,payment_order:3010,has_payer,ООО «Орион»
+payment_order_010.txt,payment_order:3010,has_receiver,ООО «Вектор Финанс»
+payment_order_010.txt,payment_order:3010,has_amount,"572757,60 RUB"
+payment_order_010.txt,payment_order:3010,has_date,03.03.2025
+payment_order_010.txt,payment_order:3010,based_on_contract,510
+payment_order_010.txt,payment_order:3010,has_status,исполнено
+payment_order_011.txt,payment_order:3011,has_payer,ООО «Дельта Сервис»
+payment_order_011.txt,payment_order:3011,has_receiver,ООО «Альфа Поставка»
+payment_order_011.txt,payment_order:3011,has_amount,"787823,85 RUB"
+payment_order_011.txt,payment_order:3011,has_date,22.09.2025
+payment_order_011.txt,payment_order:3011,based_on_contract,511
+payment_order_011.txt,payment_order:3011,has_status,исполнено
+payment_order_012.txt,payment_order:3012,has_payer,ООО «Дельта Сервис»
+payment_order_012.txt,payment_order:3012,has_receiver,ООО «ФинСервис»
+payment_order_012.txt,payment_order:3012,has_amount,"976928,54 RUB"
+payment_order_012.txt,payment_order:3012,has_date,20.05.2025
+payment_order_012.txt,payment_order:3012,based_on_contract,512
+payment_order_012.txt,payment_order:3012,has_status,исполнено
+payment_order_013.txt,payment_order:3013,has_payer,ООО «Ритм»
+payment_order_013.txt,payment_order:3013,has_receiver,АО «Сибирская логистика»
+payment_order_013.txt,payment_order:3013,has_amount,"745961,72 RUB"
+payment_order_013.txt,payment_order:3013,has_date,30.03.2026
+payment_order_013.txt,payment_order:3013,based_on_contract,513
+payment_order_013.txt,payment_order:3013,has_status,исполнено
+payment_order_014.txt,payment_order:3014,has_payer,ООО «Ритм»
+payment_order_014.txt,payment_order:3014,has_receiver,ООО «Бизнес Ресурс»
+payment_order_014.txt,payment_order:3014,has_amount,"130682,75 RUB"
+payment_order_014.txt,payment_order:3014,has_date,19.05.2025
+payment_order_014.txt,payment_order:3014,based_on_contract,514
+payment_order_014.txt,payment_order:3014,has_status,исполнено
+payment_order_015.txt,payment_order:3015,has_payer,АО «Норд Финанс»
+payment_order_015.txt,payment_order:3015,has_receiver,ООО «Контур Партнер»
+payment_order_015.txt,payment_order:3015,has_amount,"544363,68 RUB"
+payment_order_015.txt,payment_order:3015,has_date,11.07.2025
+payment_order_015.txt,payment_order:3015,based_on_contract,515
+payment_order_015.txt,payment_order:3015,has_status,исполнено
+payment_order_016.txt,payment_order:3016,has_payer,ООО «Ритм»
+payment_order_016.txt,payment_order:3016,has_receiver,ООО «ФинСервис»
+payment_order_016.txt,payment_order:3016,has_amount,"681374,16 RUB"
+payment_order_016.txt,payment_order:3016,has_date,20.09.2025
+payment_order_016.txt,payment_order:3016,based_on_contract,516
+payment_order_016.txt,payment_order:3016,has_status,исполнено
+payment_order_017.txt,payment_order:3017,has_payer,ООО «Бета Трейд»
+payment_order_017.txt,payment_order:3017,has_receiver,ООО «ПромРасчет»
+payment_order_017.txt,payment_order:3017,has_amount,"317510,19 RUB"
+payment_order_017.txt,payment_order:3017,has_date,23.08.2025
+payment_order_017.txt,payment_order:3017,based_on_contract,517
+payment_order_017.txt,payment_order:3017,has_status,исполнено
+payment_order_018.txt,payment_order:3018,has_payer,АО «Гамма Групп»
+payment_order_018.txt,payment_order:3018,has_receiver,ООО «ПромРасчет»
+payment_order_018.txt,payment_order:3018,has_amount,"42571,30 RUB"
+payment_order_018.txt,payment_order:3018,has_date,25.11.2025
+payment_order_018.txt,payment_order:3018,based_on_contract,518
+payment_order_018.txt,payment_order:3018,has_status,исполнено
+payment_order_019.txt,payment_order:3019,has_payer,ООО «Орион»
+payment_order_019.txt,payment_order:3019,has_receiver,ООО «ФинСервис»
+payment_order_019.txt,payment_order:3019,has_amount,"20110,75 USD"
+payment_order_019.txt,payment_order:3019,has_date,28.03.2026
+payment_order_019.txt,payment_order:3019,based_on_contract,519
+payment_order_019.txt,payment_order:3019,has_status,исполнено
+payment_order_020.txt,payment_order:3020,has_payer,АО «Каскад»
+payment_order_020.txt,payment_order:3020,has_receiver,ООО «ФинСервис»
+payment_order_020.txt,payment_order:3020,has_amount,"287240,53 RUB"
+payment_order_020.txt,payment_order:3020,has_date,04.06.2025
+payment_order_020.txt,payment_order:3020,based_on_contract,520
+payment_order_020.txt,payment_order:3020,has_status,исполнено
+payment_order_021.txt,payment_order:3021,has_payer,ООО «Сириус»
+payment_order_021.txt,payment_order:3021,has_receiver,АО «Городские системы»
+payment_order_021.txt,payment_order:3021,has_amount,"622143,51 RUB"
+payment_order_021.txt,payment_order:3021,has_date,13.08.2025
+payment_order_021.txt,payment_order:3021,based_on_contract,521
+payment_order_021.txt,payment_order:3021,has_status,исполнено
+payment_order_022.txt,payment_order:3022,has_payer,АО «Гамма Групп»
+payment_order_022.txt,payment_order:3022,has_receiver,АО «Сибирская логистика»
+payment_order_022.txt,payment_order:3022,has_amount,"962317,06 RUB"
+payment_order_022.txt,payment_order:3022,has_date,28.06.2025
+payment_order_022.txt,payment_order:3022,based_on_contract,522
+payment_order_022.txt,payment_order:3022,has_status,исполнено
+payment_order_023.txt,payment_order:3023,has_payer,ООО «Дельта Сервис»
+payment_order_023.txt,payment_order:3023,has_receiver,ООО «Бизнес Ресурс»
+payment_order_023.txt,payment_order:3023,has_amount,"650249,29 RUB"
+payment_order_023.txt,payment_order:3023,has_date,05.03.2026
+payment_order_023.txt,payment_order:3023,based_on_contract,523
+payment_order_023.txt,payment_order:3023,has_status,исполнено
+payment_order_024.txt,payment_order:3024,has_payer,ООО «Прайм Системс»
+payment_order_024.txt,payment_order:3024,has_receiver,ООО «ФинСервис»
+payment_order_024.txt,payment_order:3024,has_amount,"18792,15 EUR"
+payment_order_024.txt,payment_order:3024,has_date,01.09.2025
+payment_order_024.txt,payment_order:3024,based_on_contract,524
+payment_order_024.txt,payment_order:3024,has_status,исполнено
+payment_order_025.txt,payment_order:3025,has_payer,АО «Норд Финанс»
+payment_order_025.txt,payment_order:3025,has_receiver,ООО «Альфа Поставка»
+payment_order_025.txt,payment_order:3025,has_amount,"412911,28 RUB"
+payment_order_025.txt,payment_order:3025,has_date,14.08.2025
+payment_order_025.txt,payment_order:3025,based_on_contract,525
+payment_order_025.txt,payment_order:3025,has_status,исполнено
+payment_order_026.txt,payment_order:3026,has_payer,АО «Норд Финанс»
+payment_order_026.txt,payment_order:3026,has_receiver,ООО «Контур Партнер»
+payment_order_026.txt,payment_order:3026,has_amount,"262275,30 RUB"
+payment_order_026.txt,payment_order:3026,has_date,06.07.2025
+payment_order_026.txt,payment_order:3026,based_on_contract,526
+payment_order_026.txt,payment_order:3026,has_status,исполнено
+payment_order_027.txt,payment_order:3027,has_payer,ООО «Сириус»
+payment_order_027.txt,payment_order:3027,has_receiver,АО «Сибирская логистика»
+payment_order_027.txt,payment_order:3027,has_amount,"14721,17 EUR"
+payment_order_027.txt,payment_order:3027,has_date,21.03.2026
+payment_order_027.txt,payment_order:3027,based_on_contract,527
+payment_order_027.txt,payment_order:3027,has_status,исполнено
+payment_order_028.txt,payment_order:3028,has_payer,АО «Норд Финанс»
+payment_order_028.txt,payment_order:3028,has_receiver,ООО «Бизнес Ресурс»
+payment_order_028.txt,payment_order:3028,has_amount,"347466,54 RUB"
+payment_order_028.txt,payment_order:3028,has_date,06.06.2025
+payment_order_028.txt,payment_order:3028,based_on_contract,528
+payment_order_028.txt,payment_order:3028,has_status,исполнено
+payment_order_029.txt,payment_order:3029,has_payer,ООО «Альфа»
+payment_order_029.txt,payment_order:3029,has_receiver,ООО «ТехИнвест»
+payment_order_029.txt,payment_order:3029,has_amount,"1852,26 EUR"
+payment_order_029.txt,payment_order:3029,has_date,24.12.2025
+payment_order_029.txt,payment_order:3029,based_on_contract,529
+payment_order_029.txt,payment_order:3029,has_status,исполнено
+payment_order_030.txt,payment_order:3030,has_payer,АО «Норд Финанс»
+payment_order_030.txt,payment_order:3030,has_receiver,ООО «Бизнес Ресурс»
+payment_order_030.txt,payment_order:3030,has_amount,"242937,60 RUB"
+payment_order_030.txt,payment_order:3030,has_date,15.01.2026
+payment_order_030.txt,payment_order:3030,based_on_contract,530
+payment_order_030.txt,payment_order:3030,has_status,исполнено
+payment_order_031.txt,payment_order:3031,has_payer,ООО «Бета Трейд»
+payment_order_031.txt,payment_order:3031,has_receiver,ООО «Альфа Поставка»
+payment_order_031.txt,payment_order:3031,has_amount,"192690,48 RUB"
+payment_order_031.txt,payment_order:3031,has_date,28.11.2025
+payment_order_031.txt,payment_order:3031,based_on_contract,531
+payment_order_031.txt,payment_order:3031,has_status,исполнено
+payment_order_032.txt,payment_order:3032,has_payer,ООО «Альфа»
+payment_order_032.txt,payment_order:3032,has_receiver,АО «Городские системы»
+payment_order_032.txt,payment_order:3032,has_amount,"731383,83 RUB"
+payment_order_032.txt,payment_order:3032,has_date,28.09.2025
+payment_order_032.txt,payment_order:3032,based_on_contract,532
+payment_order_032.txt,payment_order:3032,has_status,исполнено
+payment_order_033.txt,payment_order:3033,has_payer,ООО «Прайм Системс»
+payment_order_033.txt,payment_order:3033,has_receiver,ООО «ПромРасчет»
+payment_order_033.txt,payment_order:3033,has_amount,"606674,58 RUB"
+payment_order_033.txt,payment_order:3033,has_date,03.10.2025
+payment_order_033.txt,payment_order:3033,based_on_contract,533
+payment_order_033.txt,payment_order:3033,has_status,исполнено
+payment_order_034.txt,payment_order:3034,has_payer,ООО «Ритм»
+payment_order_034.txt,payment_order:3034,has_receiver,ООО «ПромРасчет»
+payment_order_034.txt,payment_order:3034,has_amount,"187606,43 RUB"
+payment_order_034.txt,payment_order:3034,has_date,23.05.2025
+payment_order_034.txt,payment_order:3034,based_on_contract,534
+payment_order_034.txt,payment_order:3034,has_status,исполнено
+payment_order_035.txt,payment_order:3035,has_payer,АО «Норд Финанс»
+payment_order_035.txt,payment_order:3035,has_receiver,ООО «ФинСервис»
+payment_order_035.txt,payment_order:3035,has_amount,"658651,66 RUB"
+payment_order_035.txt,payment_order:3035,has_date,14.05.2025
+payment_order_035.txt,payment_order:3035,based_on_contract,535
+payment_order_035.txt,payment_order:3035,has_status,исполнено
+payment_order_036.txt,payment_order:3036,has_payer,АО «Каскад»
+payment_order_036.txt,payment_order:3036,has_receiver,АО «Северный капитал»
+payment_order_036.txt,payment_order:3036,has_amount,"23400,18 EUR"
+payment_order_036.txt,payment_order:3036,has_date,03.11.2025
+payment_order_036.txt,payment_order:3036,based_on_contract,536
+payment_order_036.txt,payment_order:3036,has_status,исполнено
+payment_order_037.txt,payment_order:3037,has_payer,АО «Каскад»
+payment_order_037.txt,payment_order:3037,has_receiver,ООО «Альфа Поставка»
+payment_order_037.txt,payment_order:3037,has_amount,"124852,48 RUB"
+payment_order_037.txt,payment_order:3037,has_date,13.08.2025
+payment_order_037.txt,payment_order:3037,based_on_contract,537
+payment_order_037.txt,payment_order:3037,has_status,исполнено
+payment_order_038.txt,payment_order:3038,has_payer,ООО «Ритм»
+payment_order_038.txt,payment_order:3038,has_receiver,АО «Северный капитал»
+payment_order_038.txt,payment_order:3038,has_amount,"695581,87 RUB"
+payment_order_038.txt,payment_order:3038,has_date,05.04.2026
+payment_order_038.txt,payment_order:3038,based_on_contract,538
+payment_order_038.txt,payment_order:3038,has_status,исполнено
+payment_order_039.txt,payment_order:3039,has_payer,ООО «Альфа»
+payment_order_039.txt,payment_order:3039,has_receiver,ООО «Контур Партнер»
+payment_order_039.txt,payment_order:3039,has_amount,"465535,25 RUB"
+payment_order_039.txt,payment_order:3039,has_date,14.04.2025
+payment_order_039.txt,payment_order:3039,based_on_contract,539
+payment_order_039.txt,payment_order:3039,has_status,исполнено
+payment_order_040.txt,payment_order:3040,has_payer,ООО «Прайм Системс»
+payment_order_040.txt,payment_order:3040,has_receiver,ООО «ФинСервис»
+payment_order_040.txt,payment_order:3040,has_amount,"469259,83 RUB"
+payment_order_040.txt,payment_order:3040,has_date,06.05.2025
+payment_order_040.txt,payment_order:3040,based_on_contract,540
+payment_order_040.txt,payment_order:3040,has_status,исполнено
+payment_order_041.txt,payment_order:3041,has_payer,ООО «Прайм Системс»
+payment_order_041.txt,payment_order:3041,has_receiver,АО «Северный капитал»
+payment_order_041.txt,payment_order:3041,has_amount,"11962,05 USD"
+payment_order_041.txt,payment_order:3041,has_date,27.08.2025
+payment_order_041.txt,payment_order:3041,based_on_contract,541
+payment_order_041.txt,payment_order:3041,has_status,исполнено
+payment_order_042.txt,payment_order:3042,has_payer,АО «Каскад»
+payment_order_042.txt,payment_order:3042,has_receiver,АО «Северный капитал»
+payment_order_042.txt,payment_order:3042,has_amount,"312254,47 RUB"
+payment_order_042.txt,payment_order:3042,has_date,14.10.2025
+payment_order_042.txt,payment_order:3042,based_on_contract,542
+payment_order_042.txt,payment_order:3042,has_status,исполнено
+payment_order_043.txt,payment_order:3043,has_payer,ООО «Альфа»
+payment_order_043.txt,payment_order:3043,has_receiver,ООО «Альфа Поставка»
+payment_order_043.txt,payment_order:3043,has_amount,"846104,17 RUB"
+payment_order_043.txt,payment_order:3043,has_date,31.08.2025
+payment_order_043.txt,payment_order:3043,based_on_contract,543
+payment_order_043.txt,payment_order:3043,has_status,исполнено
+payment_order_044.txt,payment_order:3044,has_payer,ООО «Прайм Системс»
+payment_order_044.txt,payment_order:3044,has_receiver,ООО «ТехИнвест»
+payment_order_044.txt,payment_order:3044,has_amount,"194288,35 RUB"
+payment_order_044.txt,payment_order:3044,has_date,29.08.2025
+payment_order_044.txt,payment_order:3044,based_on_contract,544
+payment_order_044.txt,payment_order:3044,has_status,исполнено
+payment_order_045.txt,payment_order:3045,has_payer,ООО «Прайм Системс»
+payment_order_045.txt,payment_order:3045,has_receiver,ООО «Контур Партнер»
+payment_order_045.txt,payment_order:3045,has_amount,"421280,54 RUB"
+payment_order_045.txt,payment_order:3045,has_date,11.03.2026
+payment_order_045.txt,payment_order:3045,based_on_contract,545
+payment_order_045.txt,payment_order:3045,has_status,исполнено
+payment_order_046.txt,payment_order:3046,has_payer,АО «Гамма Групп»
+payment_order_046.txt,payment_order:3046,has_receiver,ООО «Альфа Поставка»
+payment_order_046.txt,payment_order:3046,has_amount,"964629,15 RUB"
+payment_order_046.txt,payment_order:3046,has_date,17.03.2025
+payment_order_046.txt,payment_order:3046,based_on_contract,546
+payment_order_046.txt,payment_order:3046,has_status,исполнено
+payment_order_047.txt,payment_order:3047,has_payer,ООО «Ритм»
+payment_order_047.txt,payment_order:3047,has_receiver,АО «Городские системы»
+payment_order_047.txt,payment_order:3047,has_amount,"272739,74 RUB"
+payment_order_047.txt,payment_order:3047,has_date,19.08.2025
+payment_order_047.txt,payment_order:3047,based_on_contract,547
+payment_order_047.txt,payment_order:3047,has_status,исполнено
+payment_order_048.txt,payment_order:3048,has_payer,АО «Гамма Групп»
+payment_order_048.txt,payment_order:3048,has_receiver,АО «Городские системы»
+payment_order_048.txt,payment_order:3048,has_amount,"16783,56 USD"
+payment_order_048.txt,payment_order:3048,has_date,29.07.2025
+payment_order_048.txt,payment_order:3048,based_on_contract,548
+payment_order_048.txt,payment_order:3048,has_status,исполнено
+payment_order_049.txt,payment_order:3049,has_payer,АО «Гамма Групп»
+payment_order_049.txt,payment_order:3049,has_receiver,ООО «ФинСервис»
+payment_order_049.txt,payment_order:3049,has_amount,"7247,76 USD"
+payment_order_049.txt,payment_order:3049,has_date,20.03.2025
+payment_order_049.txt,payment_order:3049,based_on_contract,549
+payment_order_049.txt,payment_order:3049,has_status,исполнено
+payment_order_050.txt,payment_order:3050,has_payer,ООО «Бета Трейд»
+payment_order_050.txt,payment_order:3050,has_receiver,АО «Сибирская логистика»
+payment_order_050.txt,payment_order:3050,has_amount,"150044,95 RUB"
+payment_order_050.txt,payment_order:3050,has_date,12.03.2026
+payment_order_050.txt,payment_order:3050,based_on_contract,550
+payment_order_050.txt,payment_order:3050,has_status,исполнено
+payment_request_001.txt,payment_request:Z-9001,has_counterparty,ООО «ПромРасчет»
+payment_request_001.txt,payment_request:Z-9001,has_initiator,Сидоров А.А.
+payment_request_001.txt,payment_request:Z-9001,has_department,IT-отдел
+payment_request_001.txt,payment_request:Z-9001,has_amount,"738688,87 RUB"
+payment_request_001.txt,payment_request:Z-9001,has_date,26.10.2025
+payment_request_001.txt,payment_request:Z-9001,has_status,на согласовании
+payment_request_002.txt,payment_request:Z-9002,has_counterparty,ООО «Контур Партнер»
+payment_request_002.txt,payment_request:Z-9002,has_initiator,Петров П.П.
+payment_request_002.txt,payment_request:Z-9002,has_department,производственный отдел
+payment_request_002.txt,payment_request:Z-9002,has_amount,"522604,87 RUB"
+payment_request_002.txt,payment_request:Z-9002,has_date,03.08.2025
+payment_request_002.txt,payment_request:Z-9002,has_status,на согласовании
+payment_request_003.txt,payment_request:Z-9003,has_counterparty,ООО «Вектор Финанс»
+payment_request_003.txt,payment_request:Z-9003,has_initiator,Иванов И.И.
+payment_request_003.txt,payment_request:Z-9003,has_department,административный отдел
+payment_request_003.txt,payment_request:Z-9003,has_amount,"668216,72 RUB"
+payment_request_003.txt,payment_request:Z-9003,has_date,13.04.2026
+payment_request_003.txt,payment_request:Z-9003,has_status,на согласовании
+payment_request_004.txt,payment_request:Z-9004,has_counterparty,ООО «ТехИнвест»
+payment_request_004.txt,payment_request:Z-9004,has_initiator,Иванов И.И.
+payment_request_004.txt,payment_request:Z-9004,has_department,отдел маркетинга
+payment_request_004.txt,payment_request:Z-9004,has_amount,"584676,65 RUB"
+payment_request_004.txt,payment_request:Z-9004,has_date,08.02.2026
+payment_request_004.txt,payment_request:Z-9004,has_status,на согласовании
+payment_request_005.txt,payment_request:Z-9005,has_counterparty,АО «Северный капитал»
+payment_request_005.txt,payment_request:Z-9005,has_initiator,Иванов И.И.
+payment_request_005.txt,payment_request:Z-9005,has_department,IT-отдел
+payment_request_005.txt,payment_request:Z-9005,has_amount,"816624,75 RUB"
+payment_request_005.txt,payment_request:Z-9005,has_date,24.03.2026
+payment_request_005.txt,payment_request:Z-9005,has_status,на согласовании
+payment_request_006.txt,payment_request:Z-9006,has_counterparty,ООО «ФинСервис»
+payment_request_006.txt,payment_request:Z-9006,has_initiator,Смирнова О.Н.
+payment_request_006.txt,payment_request:Z-9006,has_department,отдел маркетинга
+payment_request_006.txt,payment_request:Z-9006,has_amount,"950828,55 RUB"
+payment_request_006.txt,payment_request:Z-9006,has_date,16.01.2026
+payment_request_006.txt,payment_request:Z-9006,has_status,на согласовании
+payment_request_007.txt,payment_request:Z-9007,has_counterparty,ООО «ПромРасчет»
+payment_request_007.txt,payment_request:Z-9007,has_initiator,Смирнова О.Н.
+payment_request_007.txt,payment_request:Z-9007,has_department,отдел маркетинга
+payment_request_007.txt,payment_request:Z-9007,has_amount,"848064,08 RUB"
+payment_request_007.txt,payment_request:Z-9007,has_date,17.11.2025
+payment_request_007.txt,payment_request:Z-9007,has_status,на согласовании
+payment_request_008.txt,payment_request:Z-9008,has_counterparty,ООО «Альфа Поставка»
+payment_request_008.txt,payment_request:Z-9008,has_initiator,Иванов И.И.
+payment_request_008.txt,payment_request:Z-9008,has_department,отдел закупок
+payment_request_008.txt,payment_request:Z-9008,has_amount,"104311,73 RUB"
+payment_request_008.txt,payment_request:Z-9008,has_date,12.02.2026
+payment_request_008.txt,payment_request:Z-9008,has_status,на согласовании
+payment_request_009.txt,payment_request:Z-9009,has_counterparty,АО «Северный капитал»
+payment_request_009.txt,payment_request:Z-9009,has_initiator,Кузнецова Е.В.
+payment_request_009.txt,payment_request:Z-9009,has_department,IT-отдел
+payment_request_009.txt,payment_request:Z-9009,has_amount,"837513,73 RUB"
+payment_request_009.txt,payment_request:Z-9009,has_date,11.08.2025
+payment_request_009.txt,payment_request:Z-9009,has_status,на согласовании
+payment_request_010.txt,payment_request:Z-9010,has_counterparty,ООО «ПромРасчет»
+payment_request_010.txt,payment_request:Z-9010,has_initiator,Сидоров А.А.
+payment_request_010.txt,payment_request:Z-9010,has_department,административный отдел
+payment_request_010.txt,payment_request:Z-9010,has_amount,"303097,53 RUB"
+payment_request_010.txt,payment_request:Z-9010,has_date,01.10.2025
+payment_request_010.txt,payment_request:Z-9010,has_status,на согласовании
+payment_request_011.txt,payment_request:Z-9011,has_counterparty,ООО «Бизнес Ресурс»
+payment_request_011.txt,payment_request:Z-9011,has_initiator,Петров П.П.
+payment_request_011.txt,payment_request:Z-9011,has_department,производственный отдел
+payment_request_011.txt,payment_request:Z-9011,has_amount,"817931,02 RUB"
+payment_request_011.txt,payment_request:Z-9011,has_date,19.09.2025
+payment_request_011.txt,payment_request:Z-9011,has_status,на согласовании
+payment_request_012.txt,payment_request:Z-9012,has_counterparty,ООО «ТехИнвест»
+payment_request_012.txt,payment_request:Z-9012,has_initiator,Кузнецова Е.В.
+payment_request_012.txt,payment_request:Z-9012,has_department,административный отдел
+payment_request_012.txt,payment_request:Z-9012,has_amount,"274082,62 RUB"
+payment_request_012.txt,payment_request:Z-9012,has_date,01.04.2026
+payment_request_012.txt,payment_request:Z-9012,has_status,на согласовании
+payment_request_013.txt,payment_request:Z-9013,has_counterparty,ООО «Бизнес Ресурс»
+payment_request_013.txt,payment_request:Z-9013,has_initiator,Кузнецова Е.В.
+payment_request_013.txt,payment_request:Z-9013,has_department,отдел закупок
+payment_request_013.txt,payment_request:Z-9013,has_amount,"433912,22 RUB"
+payment_request_013.txt,payment_request:Z-9013,has_date,04.11.2025
+payment_request_013.txt,payment_request:Z-9013,has_status,на согласовании
+payment_request_014.txt,payment_request:Z-9014,has_counterparty,ООО «Бизнес Ресурс»
+payment_request_014.txt,payment_request:Z-9014,has_initiator,Смирнова О.Н.
+payment_request_014.txt,payment_request:Z-9014,has_department,отдел закупок
+payment_request_014.txt,payment_request:Z-9014,has_amount,"667764,63 RUB"
+payment_request_014.txt,payment_request:Z-9014,has_date,26.03.2026
+payment_request_014.txt,payment_request:Z-9014,has_status,на согласовании
+payment_request_015.txt,payment_request:Z-9015,has_counterparty,АО «Северный капитал»
+payment_request_015.txt,payment_request:Z-9015,has_initiator,Смирнова О.Н.
+payment_request_015.txt,payment_request:Z-9015,has_department,производственный отдел
+payment_request_015.txt,payment_request:Z-9015,has_amount,"466831,50 RUB"
+payment_request_015.txt,payment_request:Z-9015,has_date,27.12.2025
+payment_request_015.txt,payment_request:Z-9015,has_status,на согласовании
+payment_request_016.txt,payment_request:Z-9016,has_counterparty,ООО «ПромРасчет»
+payment_request_016.txt,payment_request:Z-9016,has_initiator,Петров П.П.
+payment_request_016.txt,payment_request:Z-9016,has_department,отдел маркетинга
+payment_request_016.txt,payment_request:Z-9016,has_amount,"827084,13 RUB"
+payment_request_016.txt,payment_request:Z-9016,has_date,01.01.2026
+payment_request_016.txt,payment_request:Z-9016,has_status,на согласовании
+payment_request_017.txt,payment_request:Z-9017,has_counterparty,ООО «ФинСервис»
+payment_request_017.txt,payment_request:Z-9017,has_initiator,Смирнова О.Н.
+payment_request_017.txt,payment_request:Z-9017,has_department,отдел маркетинга
+payment_request_017.txt,payment_request:Z-9017,has_amount,"900196,44 RUB"
+payment_request_017.txt,payment_request:Z-9017,has_date,09.09.2025
+payment_request_017.txt,payment_request:Z-9017,has_status,на согласовании
+payment_request_018.txt,payment_request:Z-9018,has_counterparty,ООО «ТехИнвест»
+payment_request_018.txt,payment_request:Z-9018,has_initiator,Кузнецова Е.В.
+payment_request_018.txt,payment_request:Z-9018,has_department,производственный отдел
+payment_request_018.txt,payment_request:Z-9018,has_amount,"463393,51 RUB"
+payment_request_018.txt,payment_request:Z-9018,has_date,18.09.2025
+payment_request_018.txt,payment_request:Z-9018,has_status,на согласовании
+payment_request_019.txt,payment_request:Z-9019,has_counterparty,ООО «Контур Партнер»
+payment_request_019.txt,payment_request:Z-9019,has_initiator,Сидоров А.А.
+payment_request_019.txt,payment_request:Z-9019,has_department,отдел маркетинга
+payment_request_019.txt,payment_request:Z-9019,has_amount,"756744,14 RUB"
+payment_request_019.txt,payment_request:Z-9019,has_date,11.09.2025
+payment_request_019.txt,payment_request:Z-9019,has_status,на согласовании
+payment_request_020.txt,payment_request:Z-9020,has_counterparty,ООО «ПромРасчет»
+payment_request_020.txt,payment_request:Z-9020,has_initiator,Петров П.П.
+payment_request_020.txt,payment_request:Z-9020,has_department,административный отдел
+payment_request_020.txt,payment_request:Z-9020,has_amount,"58674,66 RUB"
+payment_request_020.txt,payment_request:Z-9020,has_date,18.02.2026
+payment_request_020.txt,payment_request:Z-9020,has_status,на согласовании
+payment_request_021.txt,payment_request:Z-9021,has_counterparty,АО «Сибирская логистика»
+payment_request_021.txt,payment_request:Z-9021,has_initiator,Смирнова О.Н.
+payment_request_021.txt,payment_request:Z-9021,has_department,отдел маркетинга
+payment_request_021.txt,payment_request:Z-9021,has_amount,"616977,03 RUB"
+payment_request_021.txt,payment_request:Z-9021,has_date,19.03.2026
+payment_request_021.txt,payment_request:Z-9021,has_status,на согласовании
+payment_request_022.txt,payment_request:Z-9022,has_counterparty,ООО «ПромРасчет»
+payment_request_022.txt,payment_request:Z-9022,has_initiator,Петров П.П.
+payment_request_022.txt,payment_request:Z-9022,has_department,IT-отдел
+payment_request_022.txt,payment_request:Z-9022,has_amount,"735883,29 RUB"
+payment_request_022.txt,payment_request:Z-9022,has_date,10.09.2025
+payment_request_022.txt,payment_request:Z-9022,has_status,на согласовании
+payment_request_023.txt,payment_request:Z-9023,has_counterparty,ООО «Альфа Поставка»
+payment_request_023.txt,payment_request:Z-9023,has_initiator,Кузнецова Е.В.
+payment_request_023.txt,payment_request:Z-9023,has_department,отдел закупок
+payment_request_023.txt,payment_request:Z-9023,has_amount,"20642,42 RUB"
+payment_request_023.txt,payment_request:Z-9023,has_date,10.08.2025
+payment_request_023.txt,payment_request:Z-9023,has_status,на согласовании
+payment_request_024.txt,payment_request:Z-9024,has_counterparty,АО «Сибирская логистика»
+payment_request_024.txt,payment_request:Z-9024,has_initiator,Кузнецова Е.В.
+payment_request_024.txt,payment_request:Z-9024,has_department,IT-отдел
+payment_request_024.txt,payment_request:Z-9024,has_amount,"853373,20 RUB"
+payment_request_024.txt,payment_request:Z-9024,has_date,24.02.2026
+payment_request_024.txt,payment_request:Z-9024,has_status,на согласовании
+payment_request_025.txt,payment_request:Z-9025,has_counterparty,ООО «Контур Партнер»
+payment_request_025.txt,payment_request:Z-9025,has_initiator,Смирнова О.Н.
+payment_request_025.txt,payment_request:Z-9025,has_department,отдел маркетинга
+payment_request_025.txt,payment_request:Z-9025,has_amount,"681489,11 RUB"
+payment_request_025.txt,payment_request:Z-9025,has_date,01.02.2026
+payment_request_025.txt,payment_request:Z-9025,has_status,на согласовании
+payment_request_026.txt,payment_request:Z-9026,has_counterparty,ООО «ПромРасчет»
+payment_request_026.txt,payment_request:Z-9026,has_initiator,Петров П.П.
+payment_request_026.txt,payment_request:Z-9026,has_department,отдел закупок
+payment_request_026.txt,payment_request:Z-9026,has_amount,"199124,01 RUB"
+payment_request_026.txt,payment_request:Z-9026,has_date,08.08.2025
+payment_request_026.txt,payment_request:Z-9026,has_status,на согласовании
+payment_request_027.txt,payment_request:Z-9027,has_counterparty,АО «Сибирская логистика»
+payment_request_027.txt,payment_request:Z-9027,has_initiator,Петров П.П.
+payment_request_027.txt,payment_request:Z-9027,has_department,отдел закупок
+payment_request_027.txt,payment_request:Z-9027,has_amount,"641998,93 RUB"
+payment_request_027.txt,payment_request:Z-9027,has_date,14.10.2025
+payment_request_027.txt,payment_request:Z-9027,has_status,на согласовании
+payment_request_028.txt,payment_request:Z-9028,has_counterparty,АО «Городские системы»
+payment_request_028.txt,payment_request:Z-9028,has_initiator,Иванов И.И.
+payment_request_028.txt,payment_request:Z-9028,has_department,IT-отдел
+payment_request_028.txt,payment_request:Z-9028,has_amount,"157979,85 RUB"
+payment_request_028.txt,payment_request:Z-9028,has_date,26.03.2026
+payment_request_028.txt,payment_request:Z-9028,has_status,на согласовании
+payment_request_029.txt,payment_request:Z-9029,has_counterparty,ООО «ПромРасчет»
+payment_request_029.txt,payment_request:Z-9029,has_initiator,Петров П.П.
+payment_request_029.txt,payment_request:Z-9029,has_department,отдел закупок
+payment_request_029.txt,payment_request:Z-9029,has_amount,"945131,53 RUB"
+payment_request_029.txt,payment_request:Z-9029,has_date,16.03.2026
+payment_request_029.txt,payment_request:Z-9029,has_status,на согласовании
+payment_request_030.txt,payment_request:Z-9030,has_counterparty,ООО «Вектор Финанс»
+payment_request_030.txt,payment_request:Z-9030,has_initiator,Смирнова О.Н.
+payment_request_030.txt,payment_request:Z-9030,has_department,административный отдел
+payment_request_030.txt,payment_request:Z-9030,has_amount,"299512,31 RUB"
+payment_request_030.txt,payment_request:Z-9030,has_date,12.11.2025
+payment_request_030.txt,payment_request:Z-9030,has_status,на согласовании

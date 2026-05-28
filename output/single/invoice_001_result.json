@@ -1,0 +1,50 @@
+{
+  "source_file": "invoice_001.txt",
+  "document_type": "invoice",
+  "entities": {
+    "document_number": "1001",
+    "document_date": "15.01.2026",
+    "supplier": "АО «Северный капитал»",
+    "buyer": "ООО «Альфа»",
+    "amount": "230398,36",
+    "currency": "RUB",
+    "supplier_inn": "8196001338",
+    "buyer_inn": "1034131647",
+    "supplier_kpp": "908386379",
+    "buyer_kpp": "525534192",
+    "bank_account": "40265423511615594078",
+    "bik": "161849593",
+    "contract_number": "201",
+    "contract_date": "24.12.2025",
+    "payment_purpose": "лицензия на программное обеспечение",
+    "payment_deadline": "04.02.2026"
+  },
+  "relations": [
+    {
+      "subject": "invoice:1001",
+      "predicate": "has_supplier",
+      "object": "АО «Северный капитал»"
+    },
+    {
+      "subject": "invoice:1001",
+      "predicate": "has_buyer",
+      "object": "ООО «Альфа»"
+    },
+    {
+      "subject": "invoice:1001",
+      "predicate": "has_amount",
+      "object": "230398,36 RUB"
+    },
+    {
+      "subject": "invoice:1001",
+      "predicate": "has_date",
+      "object": "15.01.2026"
+    },
+    {
+      "subject": "invoice:1001",
+      "predicate": "based_on_contract",
+      "object": "201"
+    }
+  ],
+  "process_steps": []
+}

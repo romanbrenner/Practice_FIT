@@ -1,0 +1,14 @@
+{
+  "documents_processed": 210,
+  "extraction_method": "rule",
+  "document_type_counts": {
+    "bank_statement": 30,
+    "financial_regulation": 20,
+    "free_form_financial_note": 20,
+    "invoice": 60,
+    "payment_order": 50,
+    "payment_request": 30
+  },
+  "relations_extracted": 1626,
+  "process_steps_extracted": 160
+}

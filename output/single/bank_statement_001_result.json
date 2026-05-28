@@ -1,0 +1,133 @@
+{
+  "source_file": "bank_statement_001.txt",
+  "document_type": "bank_statement",
+  "entities": {
+    "document_number": "7001",
+    "organization": "ООО «Ритм»",
+    "bank_account": "30925114262582739021",
+    "period_start": "27.08.2025",
+    "period_end": "29.08.2025",
+    "operations_count": 3,
+    "operations": [
+      {
+        "date": "27.08.2025",
+        "operation_type": "Поступление",
+        "counterparty": "ООО «Вектор Финанс»",
+        "amount": "125 183,39 RUB",
+        "purpose": "лицензия на программное обеспечение"
+      },
+      {
+        "date": "28.08.2025",
+        "operation_type": "Списание",
+        "counterparty": "ООО «ТехИнвест»",
+        "amount": "426 294,06 RUB",
+        "purpose": "аренда серверных мощностей"
+      },
+      {
+        "date": "29.08.2025",
+        "operation_type": "Поступление",
+        "counterparty": "ООО «Вектор Финанс»",
+        "amount": "956 698,40 RUB",
+        "purpose": "аренда серверных мощностей"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "subject": "bank_statement:30925114262582739021",
+      "predicate": "belongs_to",
+      "object": "ООО «Ритм»"
+    },
+    {
+      "subject": "bank_statement:30925114262582739021",
+      "predicate": "contains_operation",
+      "object": "operation:1"
+    },
+    {
+      "subject": "operation:1",
+      "predicate": "has_operation_date",
+      "object": "27.08.2025"
+    },
+    {
+      "subject": "operation:1",
+      "predicate": "has_operation_type",
+      "object": "Поступление"
+    },
+    {
+      "subject": "operation:1",
+      "predicate": "has_operation_counterparty",
+      "object": "ООО «Вектор Финанс»"
+    },
+    {
+      "subject": "operation:1",
+      "predicate": "has_operation_amount",
+      "object": "125 183,39 RUB"
+    },
+    {
+      "subject": "operation:1",
+      "predicate": "has_operation_purpose",
+      "object": "лицензия на программное обеспечение"
+    },
+    {
+      "subject": "bank_statement:30925114262582739021",
+      "predicate": "contains_operation",
+      "object": "operation:2"
+    },
+    {
+      "subject": "operation:2",
+      "predicate": "has_operation_date",
+      "object": "28.08.2025"
+    },
+    {
+      "subject": "operation:2",
+      "predicate": "has_operation_type",
+      "object": "Списание"
+    },
+    {
+      "subject": "operation:2",
+      "predicate": "has_operation_counterparty",
+      "object": "ООО «ТехИнвест»"
+    },
+    {
+      "subject": "operation:2",
+      "predicate": "has_operation_amount",
+      "object": "426 294,06 RUB"
+    },
+    {
+      "subject": "operation:2",
+      "predicate": "has_operation_purpose",
+      "object": "аренда серверных мощностей"
+    },
+    {
+      "subject": "bank_statement:30925114262582739021",
+      "predicate": "contains_operation",
+      "object": "operation:3"
+    },
+    {
+      "subject": "operation:3",
+      "predicate": "has_operation_date",
+      "object": "29.08.2025"
+    },
+    {
+      "subject": "operation:3",
+      "predicate": "has_operation_type",
+      "object": "Поступление"
+    },
+    {
+      "subject": "operation:3",
+      "predicate": "has_operation_counterparty",
+      "object": "ООО «Вектор Финанс»"
+    },
+    {
+      "subject": "operation:3",
+      "predicate": "has_operation_amount",
+      "object": "956 698,40 RUB"
+    },
+    {
+      "subject": "operation:3",
+      "predicate": "has_operation_purpose",
+      "object": "аренда серверных мощностей"
+    }
+  ],
+  "process_steps": []
+}

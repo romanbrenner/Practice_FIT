@@ -1,0 +1,48 @@
+{
+  "source_file": "free_form_financial_note_001.txt",
+  "document_type": "free_form_financial_note",
+  "entities": {
+    "document_number": "N-1201",
+    "document_date": "06.09.2025",
+    "initiator": "Кузнецова Е.В.",
+    "department": "отдел закупок",
+    "counterparty": "ООО «Бизнес Ресурс»",
+    "amount": "170686,77",
+    "currency": "RUB",
+    "contract_number": "F-801",
+    "payment_deadline": "16.09.2025"
+  },
+  "relations": [
+    {
+      "subject": "free_form_financial_note:N-1201",
+      "predicate": "has_counterparty",
+      "object": "ООО «Бизнес Ресурс»"
+    },
+    {
+      "subject": "free_form_financial_note:N-1201",
+      "predicate": "has_initiator",
+      "object": "Кузнецова Е.В."
+    },
+    {
+      "subject": "free_form_financial_note:N-1201",
+      "predicate": "has_department",
+      "object": "отдел закупок"
+    },
+    {
+      "subject": "free_form_financial_note:N-1201",
+      "predicate": "has_amount",
+      "object": "170686,77 RUB"
+    },
+    {
+      "subject": "free_form_financial_note:N-1201",
+      "predicate": "has_date",
+      "object": "06.09.2025"
+    },
+    {
+      "subject": "free_form_financial_note:N-1201",
+      "predicate": "based_on_contract",
+      "object": "F-801"
+    }
+  ],
+  "process_steps": []
+}

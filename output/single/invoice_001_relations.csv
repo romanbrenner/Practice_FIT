@@ -1,0 +1,6 @@
+source_file,subject,predicate,object
+invoice_001.txt,invoice:1001,has_supplier,АО «Северный капитал»
+invoice_001.txt,invoice:1001,has_buyer,ООО «Альфа»
+invoice_001.txt,invoice:1001,has_amount,"230398,36 RUB"
+invoice_001.txt,invoice:1001,has_date,15.01.2026
+invoice_001.txt,invoice:1001,based_on_contract,201

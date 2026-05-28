@@ -1,0 +1,20 @@
+source_file,subject,predicate,object
+bank_statement_001.txt,bank_statement:30925114262582739021,belongs_to,ООО «Ритм»
+bank_statement_001.txt,bank_statement:30925114262582739021,contains_operation,operation:1
+bank_statement_001.txt,operation:1,has_operation_date,27.08.2025
+bank_statement_001.txt,operation:1,has_operation_type,Поступление
+bank_statement_001.txt,operation:1,has_operation_counterparty,ООО «Вектор Финанс»
+bank_statement_001.txt,operation:1,has_operation_amount,"125 183,39 RUB"
+bank_statement_001.txt,operation:1,has_operation_purpose,лицензия на программное обеспечение
+bank_statement_001.txt,bank_statement:30925114262582739021,contains_operation,operation:2
+bank_statement_001.txt,operation:2,has_operation_date,28.08.2025
+bank_statement_001.txt,operation:2,has_operation_type,Списание
+bank_statement_001.txt,operation:2,has_operation_counterparty,ООО «ТехИнвест»
+bank_statement_001.txt,operation:2,has_operation_amount,"426 294,06 RUB"
+bank_statement_001.txt,operation:2,has_operation_purpose,аренда серверных мощностей
+bank_statement_001.txt,bank_statement:30925114262582739021,contains_operation,operation:3
+bank_statement_001.txt,operation:3,has_operation_date,29.08.2025
+bank_statement_001.txt,operation:3,has_operation_type,Поступление
+bank_statement_001.txt,operation:3,has_operation_counterparty,ООО «Вектор Финанс»
+bank_statement_001.txt,operation:3,has_operation_amount,"956 698,40 RUB"
+bank_statement_001.txt,operation:3,has_operation_purpose,аренда серверных мощностей
